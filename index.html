@@ -20,7 +20,7 @@ select{border-radius:6px;color:white}dialog{background:white;color:var(--blue)}.
 .title{margin:16px 0 8px}h2,h1,.big{color:var(--blue)}.item{background:white;padding:9px;border-radius:4px}.item:nth-child(even){background:#edf3fa}.art{width:28px;height:28px}.panel,.primary,.tabs,.tabs button,dialog{border-radius:8px}.panel{margin-top:16px}.panel .title{margin-top:0}.chart i{background:#3893ba;border-radius:3px 3px 0 0}.chart .hot i,.line i{background:#198b80}.line{background:#ccdae9;height:8px}.milestone{padding:16px;font-size:14px}.compare b,.compare select{display:block;margin-top:6px;font-size:16px;overflow-wrap:anywhere}.compare b{padding:10px 0}table{background:#eef4fc}th{color:var(--blue)}.grid{gap:16px}
 @media(max-width:720px){main,header{padding-inline:13px}.tiles,.shortcuts{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.tiles div:last-child:nth-child(odd),.quick:last-child:nth-child(odd){grid-column:span 2}.tiles div{padding:11px 14px;font-size:13px}.routes,.leaders,.compare{grid-auto-flow:row;gap:6px}.route{padding:10px 14px;font-size:14px}.route span{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}.route small{font-size:12px}.leader{padding:10px 14px}.leader strong{font-size:19px}.quick{font-size:13px;padding:9px}.intro{font-size:12px;padding:12px}.tiles strong{font-size:26px;margin-top:2px}nav button{font-size:10px}.compare label{padding:10px}.title select{font-size:13px}header{font-size:22px}.grid{display:block}.chart{gap:3px}}
 .art[data-pic]{display:inline-block;overflow:hidden;flex:none;width:44px;height:44px;vertical-align:middle}.art img{width:100%;height:100%;object-fit:cover;display:block}.leader .art[data-pic]{float:left;margin-right:12px;width:62px;height:62px}.portrait{display:flex;align-items:center;gap:18px;margin:14px 0}.portrait .art[data-pic]{width:min(36vw,166px);height:min(36vw,166px);border-radius:16px}.art.round[data-pic]{border-radius:50%}.portrait .primary{margin:0}.portrait a:not([hidden]){display:block}.leader strong{font-size:19px}.leader small{display:block}.leader{overflow:hidden}.portrait .link{font-size:13px}.item .art[data-pic]{width:38px;height:38px}@media(max-width:390px){.leader .art[data-pic]{height:54px;width:54px}.leader strong{font-size:17px}}.portrait [role=status]{display:block;margin:6px 0}.portrait .pill{margin-bottom:7px}.portrait>div{min-width:0}.portrait{gap:10px}.portrait [hidden]{display:none!important}</style>
-<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v1.5</small><div id="actions"></div></header>
+<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v1.5.1</small><div id="actions"></div></header>
 <main id="main">Cargando tus escuchas…</main><nav id="nav"></nav><dialog id="modal"></dialog><input id="upload" type="file" accept=".csv,text/csv" hidden><script>;(()=>{
 const $=id=>document.getElementById(id),main=$('main'),nav=$('nav'),modal=$('modal'),upload=$('upload')
 const icons={Inicio:'M3 10 12 3 21 10V21H15V14H9V21H3Z',Anual:'M5 4H19Q21 4 21 6V19Q21 21 19 21H5Q3 21 3 19V6Q3 4 5 4M3 9H21M8 2V6M16 2V6M8 14H9M14 14H15M8 17H9', 'All Time':'M4 20V12M10 20V4M16 20V8M22 20V15',Artistas:'M16 21V19Q16 15 9 15T2 19V21M13 7A4 4 0 1 1 5 7A4 4 0 1 1 13 7M17 4Q23 8 17 11M19 15Q23 16 22 21',Buscar:'M18 10A8 8 0 1 1 2 10A8 8 0 1 1 18 10M16 16L22 22',Datos:'M12 16V3M7 8L12 3L17 8M3 14V19Q3 21 5 21H19Q21 21 21 19V14',Cerrar:'M6 6L18 18M6 18L18 6'}
@@ -214,23 +214,50 @@ function visible(k){
 }
 function priority(k){return [...active.get(k)||[]].some(el=>el.isConnected&&el.closest('.portrait'))}
 const sleep=ms=>new Promise(r=>setTimeout(r,ms))
+let failures=0,blockedUntil=0
+function waitUntilMB(){
+ try{blockedUntil=Math.max(blockedUntil,Number(localStorage.getItem('msMBpause'))||0)}catch{}
+ return blockedUntil
+}
+function noticeMB(t){
+ for(const [k,nodes] of active)for(const el of nodes){
+ const box=el.closest('.portrait')
+ if(!box||!el.isConnected||el.querySelector?.('img')||!all.get(+el.dataset.pic)?.k)continue
+ const label=box.querySelector('[role=status]')
+ if(label&&label.textContent.startsWith('Buscando'))label.textContent=t
+ }
+}
 async function pump(){
  if(pumping)return
  pumping=true
+ try{
  while(queue.length){
- await sleep(Math.max(0,nextMB-Date.now()))
+ let until=Math.max(nextMB,waitUntilMB())
+ if(Date.now()<until){
+ if(blockedUntil>Date.now())noticeMB('Buscando portada · MusicBrainz en pausa hasta '+new Date(blockedUntil).toLocaleTimeString('es-ES'))
+ await sleep(Math.min(60000,until-Date.now()));continue
+ }
  let i=queue.findIndex(t=>(t.keys||[t.k]).some(priority))
  let task=queue.splice(i<0?0:i,1)[0]
- if(!online||!(task.keys||[task.k]).some(visible)){task.resolve(null);continue}
- nextMB=Date.now()+1250
- try{task.resolve(await getJSON(task.url))}
- catch(e){
- if(task.tries++<1&&online&&(task.keys||[task.k]).some(visible)&&/429|503|502|504|abort|network|fetch|load failed/i.test(e.message)){
- nextMB=Date.now()+Math.max(e.delay||0,4000);queue.push(task)
+ const needed=()=>online&&(task.keys||[task.k]).some(visible)
+ if(!needed()){task.resolve(null);continue}
+ nextMB=Date.now()+1600
+ try{
+ let data=await getJSON(task.url)
+ failures=0;task.resolve(data)
+ }catch(e){
+ let busy=/429|503/.test(e.message)
+ if(busy){
+ failures=Math.min(5,failures+1)
+ blockedUntil=Date.now()+Math.max(e.delay||0,Math.min(120000,10000*2**(failures-1)))+Math.ceil(Math.random()*800)
+ try{localStorage.setItem('msMBpause',String(blockedUntil))}catch{}
+ }
+ if(task.tries++<1&&needed()&&(busy||/502|504|abort|network|fetch|load failed/i.test(e.message))){
+ nextMB=Math.max(nextMB,Date.now()+4000);queue.unshift(task)
  }else task.reject(e)
  }
  }
- pumping=false
+ }finally{pumping=false}
 }
 function mb(o,url){return new Promise((resolve,reject)=>{queue.push({k:photoKey(o),url,resolve,reject,tries:0});pump()})}
 function remember(k,result,img){
@@ -249,7 +276,7 @@ function remember(k,result,img){
 
 async function getJSON(url){
  let c=new AbortController(),timer=setTimeout(()=>c.abort(),9000)
- try{let r=await fetch(url,{signal:c.signal,credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok){let e=Error('HTTP '+r.status);e.delay=1000*Number(r.headers?.get('Retry-After')||0);throw e}return await r.json()}finally{clearTimeout(timer)}
+ try{let r=await fetch(url,{signal:c.signal,credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok){let e=Error('HTTP '+r.status);let h=r.headers?.get('Retry-After');e.delay=h?Math.max(0,/^\d+$/.test(h)?1000*Number(h):Date.parse(h)-Date.now())||0:0;throw e}return await r.json()}finally{clearTimeout(timer)}
 }
 const wikiJobs=[],misses=new Map()
 let wikiBusy=false, wikiNext=0
@@ -389,12 +416,19 @@ async function imageFor(o){
  if(!online)return
  let k=photoKey(base)
  let cached=sessionPics.get(k)||await photos('auto:'+k).catch(()=>null)
- if(cached?.src&&Date.now()-cached.time<30*86400000)return cached
+ if(cached?.src&&(base.k||Date.now()-cached.time<30*86400000))return cached
+ if(base.k&&!lookups.has(k)){
+ const known=await photos('coverID:'+k).catch(()=>null)
+ if(known?.src)return {...known,saved:true}
+ }
  let miss=misses.get(k)
  if(miss&&miss.until>Date.now()){if(miss.error)throw miss.error;return null}
  if(!lookups.has(k))lookups.set(k,searchImage(base).then(x=>{
  if(!x){lookups.delete(k);if(visible(k))misses.set(k,{until:Date.now()+180000})}
- else misses.delete(k)
+ else {
+ misses.delete(k)
+ if(base.k&&x.src)photos('coverID:'+k,x).catch(()=>{})
+ }
  return x},e=>{lookups.delete(k);misses.set(k,{until:Date.now()+20000,error:e});throw e}))
  return lookups.get(k)
 }
@@ -405,11 +439,11 @@ async function drawPic(el,retrying=false){
  active.get(k).add(el)
  let status=el.closest('.portrait')?.querySelector('[role=status]')
  function say(t,retry=false){if(status){status.textContent=t;status.parentElement.querySelector('.retry').hidden=online&&!retry}}
- say(online?'Buscando imagen…':'Automáticas desactivadas')
+ say(online?(o.k&&waitUntilMB()>Date.now()?'Buscando portada · MusicBrainz en pausa hasta '+new Date(blockedUntil).toLocaleTimeString('es-ES'):'Buscando imagen…'):'Automáticas desactivadas')
  let result
  try{result=await imageFor(o)}catch(e){
  let service=o.k?'MusicBrainz':'Wikipedia'
- let why=/429|ratelimited/.test(e.message)?'Límite temporal de consultas':e.name==='AbortError'?'Tiempo de espera agotado':e.message.startsWith('HTTP')?e.message:'Sin respuesta del servicio'
+ let why=o.k&&/503|429/.test(e.message)?'Servicio temporalmente ocupado. Vuelve a probar después de las '+new Date(waitUntilMB()).toLocaleTimeString('es-ES'):/429|ratelimited/.test(e.message)?'Límite temporal de consultas':e.name==='AbortError'?'Tiempo de espera agotado':e.message.startsWith('HTTP')?e.message:'Sin respuesta del servicio'
  say(service+' · '+why,true);return}
  if(!el.isConnected)return
  if(!result){if(online)say(o.k?'No se encontró el disco':'No se encontró una foto del artista',true);return}
@@ -422,7 +456,7 @@ async function drawPic(el,retrying=false){
  if(!sources.length){
  lookups.delete(k);sessionPics.delete(k)
  if(result.saved&&!retrying){
- await photos('auto:'+k,null).catch(()=>{})
+ await Promise.all([photos('auto:'+k,null),photos('coverID:'+k,null)]).catch(()=>{})
  return drawPic(el,true)
  }
  if(o.k&&result.credit&&!result.edition&&online&&visible(k)){
@@ -433,7 +467,7 @@ async function drawPic(el,retrying=false){
  result=alt;lookups.set(k,Promise.resolve(alt));sources.push(alt.src,...alt.extras)
  return attempt()
  }
- }catch(e){say('Ediciones · '+(e.message.startsWith('HTTP')?e.message:'Servicio sin respuesta'),true);return}
+ }catch(e){say(/503|429/.test(e.message)?'MusicBrainz en pausa. Prueba más tarde':'No se pudieron consultar otras ediciones',true);return}
  }
  say(o.k?'Sin portada disponible para las ediciones encontradas':'No se pudo descargar la foto',true);return
  }
@@ -464,7 +498,7 @@ async function drawPic(el,retrying=false){
 async function retryPic(o){
  if(!online){settings();return}
  let k=photoKey(albumFor(o))
- editions.delete(k);misses.delete(k);lookups.delete(k);sessionPics.delete(k);await photos('auto:'+k,null).catch(()=>{});render()
+ editions.delete(k);misses.delete(k);lookups.delete(k);sessionPics.delete(k);await Promise.all([photos('auto:'+k,null),photos('coverID:'+k,null)]).catch(()=>{});render()
 }
 function watchPics(){
  let io=new IntersectionObserver(entries=>{for(let e of entries)if(e.isIntersecting&&!e.target.querySelector('img')&&!e.target.dataset.busy){e.target.dataset.busy='1';drawPic(e.target).finally(()=>delete e.target.dataset.busy)}},{rootMargin:'60px'})
@@ -475,7 +509,7 @@ function watchPics(){
  }}).observe(document.body,{childList:true,subtree:true})
 }
 function imageToggle(){
- return '<p class="mut">La búsqueda automática consulta nombres de artistas y títulos de discos en Wikipedia, MusicBrainz y Cover Art Archive. No envía el CSV ni las fechas de escucha. Las miniaturas que se puedan guardar se reutilizan durante 30 días. Tus fotos tienen prioridad y se guardan en este navegador.</p>'+btn(online?'Desactivar imágenes automáticas':'Activar imágenes automáticas',()=>{
+ return '<p class="mut">La búsqueda automática consulta nombres de artistas y títulos de discos en Wikipedia, MusicBrainz y Cover Art Archive. No envía el CSV ni las fechas de escucha. Los discos identificados se recuerdan en este dispositivo. Las fotos automáticas de artistas se reutilizan durante 30 días. Tus fotos tienen prioridad y se guardan en este navegador.</p>'+btn(online?'Desactivar imágenes automáticas':'Activar imágenes automáticas',()=>{
  online=!online;try{localStorage.setItem('msPics',online?'yes':'no')}catch{}
  editions.clear();misses.clear();lookups.clear();modal.close();render()
  },'pill')
