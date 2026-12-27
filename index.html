@@ -20,7 +20,7 @@ select{border-radius:6px;color:white}dialog{background:white;color:var(--blue)}.
 .title{margin:16px 0 8px}h2,h1,.big{color:var(--blue)}.item{background:white;padding:9px;border-radius:4px}.item:nth-child(even){background:#edf3fa}.art{width:28px;height:28px}.panel,.primary,.tabs,.tabs button,dialog{border-radius:8px}.panel{margin-top:16px}.panel .title{margin-top:0}.chart i{background:#3893ba;border-radius:3px 3px 0 0}.chart .hot i,.line i{background:#198b80}.line{background:#ccdae9;height:8px}.milestone{padding:16px;font-size:14px}.compare b,.compare select{display:block;margin-top:6px;font-size:16px;overflow-wrap:anywhere}.compare b{padding:10px 0}table{background:#eef4fc}th{color:var(--blue)}.grid{gap:16px}
 @media(max-width:720px){main,header{padding-inline:13px}.tiles,.shortcuts{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.tiles div:last-child:nth-child(odd),.quick:last-child:nth-child(odd){grid-column:span 2}.tiles div{padding:11px 14px;font-size:13px}.routes,.leaders,.compare{grid-auto-flow:row;gap:6px}.route{padding:10px 14px;font-size:14px}.route span{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}.route small{font-size:12px}.leader{padding:10px 14px}.leader strong{font-size:19px}.quick{font-size:13px;padding:9px}.intro{font-size:12px;padding:12px}.tiles strong{font-size:26px;margin-top:2px}nav button{font-size:10px}.compare label{padding:10px}.title select{font-size:13px}header{font-size:22px}.grid{display:block}.chart{gap:3px}}
 .art[data-pic]{display:inline-block;overflow:hidden;flex:none;width:44px;height:44px;vertical-align:middle}.art img{width:100%;height:100%;object-fit:cover;display:block}.leader .art[data-pic]{float:left;margin-right:12px;width:62px;height:62px}.portrait{display:flex;align-items:center;gap:18px;margin:14px 0}.portrait .art[data-pic]{width:min(36vw,166px);height:min(36vw,166px);border-radius:16px}.art.round[data-pic]{border-radius:50%}.portrait .primary{margin:0}.portrait a:not([hidden]){display:block}.leader strong{font-size:19px}.leader small{display:block}.leader{overflow:hidden}.portrait .link{font-size:13px}.item .art[data-pic]{width:38px;height:38px}@media(max-width:390px){.leader .art[data-pic]{height:54px;width:54px}.leader strong{font-size:17px}}.portrait [role=status]{display:block;margin:6px 0}.portrait .pill{margin-bottom:7px}.portrait>div{min-width:0}.portrait{gap:10px}.portrait [hidden]{display:none!important}</style>
-<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v1.4</small><div id="actions"></div></header>
+<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v1.5</small><div id="actions"></div></header>
 <main id="main">Cargando tus escuchas…</main><nav id="nav"></nav><dialog id="modal"></dialog><input id="upload" type="file" accept=".csv,text/csv" hidden><script>;(()=>{
 const $=id=>document.getElementById(id),main=$('main'),nav=$('nav'),modal=$('modal'),upload=$('upload')
 const icons={Inicio:'M3 10 12 3 21 10V21H15V14H9V21H3Z',Anual:'M5 4H19Q21 4 21 6V19Q21 21 19 21H5Q3 21 3 19V6Q3 4 5 4M3 9H21M8 2V6M16 2V6M8 14H9M14 14H15M8 17H9', 'All Time':'M4 20V12M10 20V4M16 20V8M22 20V15',Artistas:'M16 21V19Q16 15 9 15T2 19V21M13 7A4 4 0 1 1 5 7A4 4 0 1 1 13 7M17 4Q23 8 17 11M19 15Q23 16 22 21',Buscar:'M18 10A8 8 0 1 1 2 10A8 8 0 1 1 18 10M16 16L22 22',Datos:'M12 16V3M7 8L12 3L17 8M3 14V19Q3 21 5 21H19Q21 21 21 19V14',Cerrar:'M6 6L18 18M6 18L18 6'}
@@ -219,13 +219,13 @@ async function pump(){
  pumping=true
  while(queue.length){
  await sleep(Math.max(0,nextMB-Date.now()))
- let i=queue.findIndex(t=>priority(t.k))
+ let i=queue.findIndex(t=>(t.keys||[t.k]).some(priority))
  let task=queue.splice(i<0?0:i,1)[0]
- if(!online||!visible(task.k)){task.resolve(null);continue}
+ if(!online||!(task.keys||[task.k]).some(visible)){task.resolve(null);continue}
  nextMB=Date.now()+1250
  try{task.resolve(await getJSON(task.url))}
  catch(e){
- if(task.tries++<1&&online&&visible(task.k)&&/429|503|502|504|abort|network|fetch|load failed/i.test(e.message)){
+ if(task.tries++<1&&online&&(task.keys||[task.k]).some(visible)&&/429|503|502|504|abort|network|fetch|load failed/i.test(e.message)){
  nextMB=Date.now()+Math.max(e.delay||0,4000);queue.push(task)
  }else task.reject(e)
  }
@@ -235,7 +235,7 @@ async function pump(){
 function mb(o,url){return new Promise((resolve,reject)=>{queue.push({k:photoKey(o),url,resolve,reject,tries:0});pump()})}
 function remember(k,result,img){
  if(!result.credit||result.saved)return
- const record={src:result.src,credit:result.credit,caption:result.caption,time:Date.now(),saved:true}
+ const record={edition:result.edition,src:result.src,credit:result.credit,caption:result.caption,time:Date.now(),saved:true}
  sessionPics.set(k,record)
  try{
  let cv=document.createElement('canvas'),ratio=Math.min(1,360/Math.max(img.naturalWidth,img.naturalHeight))
@@ -317,21 +317,69 @@ async function searchImage(o){
  if(o.k!==1||o.name==='Sin título')return
 
  if(!online)return
- let clean=v=>v.replace(/["\\]/g,' ').trim()
- let norm=v=>fold(v).replace(/[^\p{L}\p{N}]/gu,'')
- let core=v=>v.replace(/\s*[(\[][^)\]]*(?:deluxe|edition|expanded|remaster|bonus|platinum|anniversary|explicit|version)[^)\]]*[)\]]\s*$/i,'').trim()
- let name=core(o.name)||o.name
- let q=new URLSearchParams({fmt:'json',limit:12,query:'artist:"'+clean(o.artist)+'" AND releasegroup:"'+clean(name)+'"'})
- let data=await mb(o,'https://musicbrainz.org/ws/2/release-group/?'+q)
- if(!data)return
- const match=g=>g['artist-credit']?.some(a=>norm(a.name||'')===norm(o.artist)||norm(a.artist?.name||'')===norm(o.artist))
- const groups=(data['release-groups']||[]).filter(match)
- let a=groups.find(g=>norm(g.title)===norm(o.name))||groups.find(g=>norm(core(g.title))===norm(name))
- if(a&&/^[a-f0-9-]{36}$/.test(a.id)){
- let choices=[...new Set([a.id,...groups.filter(g=>norm(g.title)===norm(a.title)).map(g=>g.id)])].slice(0,2)
- let urls=choices.flatMap(id=>['250','500'].map(size=>'https://coverartarchive.org/release-group/'+id+'/front-'+size))
- return {src:urls.shift(),extras:urls,credit:'https://musicbrainz.org/release-group/'+a.id}
+ return albumSearch(o)
+}
+const keyTitle=v=>fold(v||'').normalize('NFKD').replace(/[^\p{L}\p{N}]/gu,'')
+const baseTitle=v=>v.replace(/\s*[(\[][^)\]]*(?:deluxe|edition|expanded|remaster|bonus|platinum|anniversary|explicit|edición|edicion)[^)\]]*[)\]]\s*$/i,'').trim()||v
+const textQuery=v=>v.replace(/["\\]/g,' ').replace(/[’‘]/g,"'").trim()
+const mbID=v=>/^[a-f0-9-]{36}$/i.test(v)
+function sameArtist(g,o){
+ const credits=g['artist-credit']||[],key=keyTitle(o.artist)
+ return !!key&&(credits.some(a=>keyTitle(a.name)===key||keyTitle(a.artist?.name)===key)||keyTitle(credits.map(x=>(x.name||x.artist?.name||'')+(x.joinphrase||'')).join(''))===key)
+}
+function artwork(items,type){
+ if(!items.length)return
+ let urls=items.slice(0,3).map(g=>'https://coverartarchive.org/'+type+'/'+g.id+'/front-250')
+ return {src:urls[0],extras:urls.slice(1),credit:'https://musicbrainz.org/'+type+'/'+items[0].id,edition:type==='release'}
+}
+function matching(items,o){
+ const target=keyTitle(o.name),core=keyTitle(baseTitle(o.name))
+ if(!target)return []
+ return items.filter(g=>mbID(g.id)&&sameArtist(g,o)&&(keyTitle(g.title)===target||keyTitle(baseTitle(g.title))===core))
+ .sort((a,b)=>Number(keyTitle(b.title)===target)-Number(keyTitle(a.title)===target)||Number(b.status==='Official')-Number(a.status==='Official'))
+}
+const batches=[],editions=new Map()
+let batchTimer
+function albumSearch(o){
+ return new Promise((ok,no)=>{
+ batches.push({o,k:photoKey(o),ok,no})
+ if(!batchTimer)batchTimer=setTimeout(flushAlbums,110)
+ })
+}
+function flushAlbums(){
+ batchTimer=null
+ batches.sort((a,b)=>Number(priority(b.k))-Number(priority(a.k)))
+ while(batches.length){
+ let list=batches.splice(0,5)
+ let clauses=list.map(({o})=>{
+ let name=textQuery(o.name),base=textQuery(baseTitle(o.name))
+ let title=name===base?'releasegroup:"'+name+'"':'(releasegroup:"'+name+'" OR releasegroup:"'+base+'")'
+ return '(artist:"'+textQuery(o.artist)+'" AND '+title+')'
+ })
+ let q=new URLSearchParams({fmt:'json',limit:50,query:clauses.join(' OR ')})
+ let url='https://musicbrainz.org/ws/2/release-group/?'+q
+ new Promise((resolve,reject)=>{queue.push({k:list[0].k,keys:list.map(j=>j.k),url,resolve,reject,tries:0});pump()}).then(data=>{
+ for(let j of list){
+ if(!data||!online||!visible(j.k)){j.ok(null);continue}
+ let found=artwork(matching(data['release-groups']||[],j.o),'release-group')
+ j.ok(found||editionFor(j.o))
  }
+ }).catch(e=>list.forEach(j=>j.no(e)))
+ }
+}
+function editionFor(o){
+ let k=photoKey(o)
+ if(!editions.has(k)){
+ let request=(async()=>{
+ const title=textQuery(baseTitle(o.name)),artist=textQuery(o.artist)
+ let q=new URLSearchParams({fmt:'json',limit:60,query:'release:"'+title+'" AND artist:"'+artist+'"'})
+ const data=await mb(o,'https://musicbrainz.org/ws/2/release/?'+q)
+ return artwork(matching(data?.releases||[],o),'release')
+ })()
+ editions.set(k,request)
+ request.then(r=>{if(!r)editions.delete(k)},()=>editions.delete(k))
+ }
+ return editions.get(k)
 }
 async function imageFor(o){
  let base=albumFor(o)
@@ -377,21 +425,35 @@ async function drawPic(el,retrying=false){
  await photos('auto:'+k,null).catch(()=>{})
  return drawPic(el,true)
  }
- say('Imagen localizada, pero falló la descarga',true);return
+ if(o.k&&result.credit&&!result.edition&&online&&visible(k)){
+ say('Buscando otra edición…')
+ try{
+ let alt=await editionFor(albumFor(o))
+ if(alt&&online&&el.isConnected){
+ result=alt;lookups.set(k,Promise.resolve(alt));sources.push(alt.src,...alt.extras)
+ return attempt()
+ }
+ }catch(e){say('Ediciones · '+(e.message.startsWith('HTTP')?e.message:'Servicio sin respuesta'),true);return}
+ }
+ say(o.k?'Sin portada disponible para las ediciones encontradas':'No se pudo descargar la foto',true);return
  }
  let src=sources[0],img=new Image()
+ if(result.edition)result.credit=src.replace('coverartarchive.org','musicbrainz.org').split('/front-')[0]
  img.alt='';img.referrerPolicy='no-referrer'
  const remote=src.startsWith('https:')
  if(remote&&cors)img.crossOrigin='anonymous'
+ let timeout=setTimeout(()=>{img.onload=null;img.onerror?.()},10000)
  img.onload=()=>{
+ clearTimeout(timeout)
  if(!el.isConnected||result.credit&&!online)return
  el.replaceChildren(img)
  remember(k,{...result,src},img)
- say(result.caption||(result.credit?'Imagen automática':'Imagen propia'))
+ say(result.caption||(result.edition?'Portada de una edición':result.credit?'Imagen automática':'Imagen propia'))
  let link=el.closest('.portrait')?.querySelector('a')
  if(link&&result.credit){link.href=result.credit;link.hidden=false}
  }
  img.onerror=()=>{
+ clearTimeout(timeout);img.onerror=img.onload=null
  if(remote&&cors)return attempt(false)
  sources.shift();attempt()
  }
@@ -402,12 +464,12 @@ async function drawPic(el,retrying=false){
 async function retryPic(o){
  if(!online){settings();return}
  let k=photoKey(albumFor(o))
- misses.delete(k);lookups.delete(k);sessionPics.delete(k);await photos('auto:'+k,null).catch(()=>{});render()
+ editions.delete(k);misses.delete(k);lookups.delete(k);sessionPics.delete(k);await photos('auto:'+k,null).catch(()=>{});render()
 }
 function watchPics(){
  let io=new IntersectionObserver(entries=>{for(let e of entries)if(e.isIntersecting&&!e.target.querySelector('img')&&!e.target.dataset.busy){e.target.dataset.busy='1';drawPic(e.target).finally(()=>delete e.target.dataset.busy)}},{rootMargin:'60px'})
  new MutationObserver(list=>{for(let m of list)for(let node of m.addedNodes)if(node.nodeType===1){
- for(let [k,set] of active){for(let el of set)if(!el.isConnected)set.delete(el);if(!set.size&&!queue.some(t=>t.k===k))active.delete(k)}
+ for(let [k,set] of active){for(let el of set)if(!el.isConnected)set.delete(el);if(!set.size&&!queue.some(t=>(t.keys||[t.k]).includes(k)))active.delete(k)}
  if(node.matches('[data-pic]'))io.observe(node)
  node.querySelectorAll('[data-pic]').forEach(x=>io.observe(x))
  }}).observe(document.body,{childList:true,subtree:true})
@@ -415,7 +477,7 @@ function watchPics(){
 function imageToggle(){
  return '<p class="mut">La búsqueda automática consulta nombres de artistas y títulos de discos en Wikipedia, MusicBrainz y Cover Art Archive. No envía el CSV ni las fechas de escucha. Las miniaturas que se puedan guardar se reutilizan durante 30 días. Tus fotos tienen prioridad y se guardan en este navegador.</p>'+btn(online?'Desactivar imágenes automáticas':'Activar imágenes automáticas',()=>{
  online=!online;try{localStorage.setItem('msPics',online?'yes':'no')}catch{}
- misses.clear();lookups.clear();modal.close();render()
+ editions.clear();misses.clear();lookups.clear();modal.close();render()
  },'pill')
 }
 function portrait(o){
