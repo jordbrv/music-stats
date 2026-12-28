@@ -159,8 +159,32 @@ nav button.active:has(.navGlow):before{display:none}
 }
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.disc22:hover .art{transform:scale(.97)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after,dialog::backdrop{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
-<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v2.3</small><button id="themeSwitch" class="ico"></button><div id="actions"></div></header>
+.facts24,.controls24,.buttons24,.entry24{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.facts24>div,.date24,.notes24{background:var(--bg);border-radius:18px;padding:16px;box-shadow:var(--elev)}
+.facts24 strong,.facts24 span{display:block}.facts24 strong{font-size:clamp(17px,3vw,24px);letter-spacing:-.7px;margin:6px 0;color:var(--green)}
+.facts24>div:nth-child(2) strong,.notes24 b{color:var(--violet)}
+.facts24 span,.facts24 small,.notes24 p{font-size:13px;color:var(--mut)}
+.notes24{margin:12px 0}.notes24 summary{cursor:pointer;font-weight:650}.notes24 table{margin-top:14px;width:100%;min-width:0;font-size:13px}.notes24 td,.notes24 th{padding:10px 4px}
+.date24{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;margin:15px 0;gap:6px}.date24 input{width:auto;max-width:100%;font-size:16px}
+.entry24 button{font-weight:700;background:var(--bg);border-radius:17px;padding:15px;color:var(--green);box-shadow:var(--elev);gap:7px}
+.entry24 button+button{color:var(--violet)}
+.award24,.scene24{background:radial-gradient(ellipse at 115% 0,#15908c,transparent 58%),linear-gradient(145deg,#102c51,#543c91);color:white;padding:25px;border-radius:22px;overflow-wrap:anywhere}
+.award24 h2,.scene24 h2{color:white;letter-spacing:-.05em;line-height:1.04;font-size:clamp(30px,5vw,47px);margin:14px 0}
+.award24 small,.scene24 small{color:#adffec;font-weight:700;letter-spacing:.5px}
+.controls24 select,.buttons24 button{min-width:0;width:100%;margin:0!important}
+.buttons24 button:only-child,.controls24 select:only-child{grid-column:span 2}
+.steps24{display:flex;gap:5px}.steps24 button{flex:1;background:transparent;min-height:28px;padding:0}.steps24 button:before{content:'';height:4px;width:100%;border-radius:4px;background:var(--line)}.steps24 button.lit:before{background:var(--green)}
+.sr24{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.scene24{display:flex;flex-direction:column;justify-content:center;min-height:clamp(340px,51dvh,610px);gap:6px}
+.scene24[data-page="2"],.scene24[data-page="4"]{background:radial-gradient(ellipse at top left,#684ab2,transparent 70%),linear-gradient(145deg,#182847,#0b7169)}
+.scene24 .art[data-pic]{height:auto;width:min(36%,16dvh);aspect-ratio:1;margin:10px 0;box-shadow:0 12px 26px #09173566}
+.scene24[data-page="0"] h2{font-size:clamp(56px,14vw,85px)}
+.list24{margin-top:12px;font-size:14px}.list24 b{color:#9df2dc;margin-right:6px}.list24 strong{float:right}.list24 p{color:white}.list24 select{max-width:100%}
+@media(max-width:600px){dialog:has(#stage24)[open]{height:100dvh;max-height:100dvh;border-radius:0;padding-top:calc(10px + env(safe-area-inset-top))}.scene24{padding:20px}.scene24 h2{margin:5px 0}.scene24 .art[data-pic]{width:min(32%,14dvh)}}
+@media(prefers-reduced-motion:no-preference){.scene24{animation:sheetUp .3s ease-out}}
+.jump24{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.jump24 .pill{flex:1;font-size:13px;white-space:nowrap;min-height:40px;padding:8px 10px}
+.notes24 .title h2{font-size:18px}.notes24 .facts24>div{padding:10px;background:var(--soft)}.notes24 .facts24 strong{font-size:16px}.entry24 button{font-size:14px;padding:14px 5px}</style>
+<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v2.4.1</small><button id="themeSwitch" class="ico"></button><div id="actions"></div></header>
 <main id="main">Cargando tus escuchas…</main><nav id="nav"></nav><dialog id="modal"></dialog><input id="upload" type="file" accept=".csv,text/csv" hidden><script>;(()=>{
 const $=id=>document.getElementById(id),main=$('main'),nav=$('nav'),modal=$('modal'),upload=$('upload')
 const icons={Inicio:'M3 10 12 3 21 10V21H15V14H9V21H3Z',Anual:'M5 4H19Q21 4 21 6V19Q21 21 19 21H5Q3 21 3 19V6Q3 4 5 4M3 9H21M8 2V6M16 2V6M8 14H9M14 14H15M8 17H9', 'All Time':'M4 20V12M10 20V4M16 20V8M22 20V15',Artistas:'M16 21V19Q16 15 9 15T2 19V21M13 7A4 4 0 1 1 5 7A4 4 0 1 1 13 7M17 4Q23 8 17 11M19 15Q23 16 22 21',Buscar:'M18 10A8 8 0 1 1 2 10A8 8 0 1 1 18 10M16 16L22 22',Datos:'M12 16V3M7 8L12 3L17 8M3 14V19Q3 21 5 21H19Q21 21 21 19V14',Cerrar:'M6 6L18 18M6 18L18 6'}
@@ -258,8 +282,143 @@ function tint(el,img){
 function wave(){
  return '<svg class="wave" viewBox="0 0 640 180" preserveAspectRatio="none" aria-hidden="true">'+Array.from({length:22},(_,i)=>'<path d="M-20 '+(36+i*6)+' C180 '+(300-i*6)+' 350 '+(-150+i*9)+' 680 '+(95+i*5)+'" stroke="white" opacity=".21" fill="none"/>').join('')+'</svg>'
 }
-function recap(y){
- let list=y?rows.filter(r=>r.y===y):rows
+const months24='Enero Febrero Marzo Abril Mayo Junio Julio Agosto Septiembre Octubre Noviembre Diciembre'.split(' ')
+const pretty24=s=>s.length===7?months24[+s.slice(5)-1]+' '+s.slice(0,4):s.split('-').reverse().join('/')
+const day24=r=>Math.floor(r.t/1440)
+function peak24(rs,k){let best='',max=0;for(let [s,n] of counts(rs,k))if(n>max){best=s;max=n}return [best,max]}
+function facts24(items){return '<div class="facts24">'+items.map(([t,v,d])=>'<div><small>'+esc(t)+'</small><strong>'+esc(v)+'</strong><span>'+esc(d)+'</span></div>').join('')+'</div>'}
+function peakFacts(rs){
+ return ['d','m'].map((k,i)=>{let [s,n]=peak24(rs,k);return [i?'Mes récord':'Día récord',fmt(n)+' escuchas',pretty24(s)]})
+}
+function deep24(o,rs){
+ let active=counts(rs,'d').size,since=day24(rows.at(-1))-day24(rs.at(-1)),lastGap,run=0,record=0,start=0
+ for(let i=0;i<rs.length;i++){
+ let gap=i?day24(rs[i])-day24(rs[i-1]):0
+ if(gap>=90)lastGap=[es(rs[i].t),gap]
+ while(day24(rs[i])-day24(rs[start])>=7)start++
+ if(i-start+1>record){record=i-start+1;run=start}
+ }
+ let info=peakFacts(rs).concat([['Días con escuchas',fmt(active),pct(rs.length/rows.length)+' del historial'],['Desde la última escucha',fmt(since)+' días','Al '+es(rows.at(-1).t)]])
+ let html=title('Tu historia')+facts24(info)+'<div class="panel notes24"><b>Mayor intensidad en 7 días</b><p>'+fmt(record)+' escuchas · '+es(rs[run].t)+' – '+es(rs[run+record-1].t)+'</p>'
+ if(!o.k)html+='<b>Décima escucha</b><p>'+(rs[9]?es(rs[9].t):'Faltan '+(10-rs.length)+' escuchas')+'</p>'
+ html+='<b>Último redescubrimiento</b><p>'+(lastGap?lastGap[0]+' · '+fmt(lastGap[1])+' días entre escuchas':'Sin pausas de 90 días o más')+'</p></div>'
+ let yr=years.filter(y=>o.years[y]),tot=0
+ html+='<details class="panel notes24"><summary>Evolución desde la primera escucha</summary><table><tr><th>Año</th><th>Escuchas</th><th>Acumulado</th></tr>'+yr.map(y=>'<tr><td>'+y+'</td><td>'+fmt(o.years[y])+'</td><td>'+fmt(tot+=o.years[y])+'</td></tr>').join('')+'</table></details>'
+ if(!o.k)html+=title('Tu canción más repetida en un día')+onRepeat(rs,2)
+ if(o.k===1){
+ let a=rank(rs,2),min=a.at(-1).n
+ html+=title('Peso de cada canción')+'<p class="mut">Solo canciones registradas en este álbum. Mínimo de '+fmt(min)+' escuchas.</p>'+a.map(({o,n},i)=>item(o,fmt(n),pct(n/rs.length)+' del álbum'+(n===min?' · Mínimo':''),i+1)).join('')
+ }
+ return html
+}
+let memMode=0,memDate='',memYear=0,awardYear=0
+function memories24(){
+ let now=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid'}).format(new Date())
+ let dateKey=memDate||now
+ let y=years.includes(memYear)?memYear:years.at(-1)
+ let html=title('Recuerdos')+tabs(['Tal día como hoy','Etapas'],memMode,i=>{memMode=i;render()})
+ let groups=[]
+ if(!memMode){
+ html+='<label class="date24">Día de referencia<input aria-label="Día de referencia" type="date" id="memDay" value="'+dateKey+'"></label>'
+ groups=years.filter(n=>n<+dateKey.slice(0,4)).reverse().map(n=>n+dateKey.slice(4)).map(s=>[pretty24(s),rows.filter(r=>r.d===s)])
+ }else{
+ html+='<div class="row"><b>Año</b>'+select(years,years.indexOf(y),i=>{memYear=years[i];render()},'Año de recuerdos')+'</div>'
+ groups=[['Enero y febrero',1,2],['Primavera',3,5],['Verano',6,8],['Otoño',9,11],['Diciembre',12,12]].map(([t,a,b])=>[t+' · '+y,rows.filter(r=>r.y===y&&+r.m.slice(5)>=a&&+r.m.slice(5)<=b)])
+ }
+ const valid=groups.filter(g=>g[1].length)
+ if(!valid.length)return html+'<p class="panel">Sin escuchas para esta selección. Prueba otra fecha.</p>'
+ return html+valid.map(([t,rs])=>title(t,'<small>'+fmt(rs.length)+' escuchas</small>')+rank(rs,2).slice(0,3).map(({o,n},i)=>item(o,fmt(n),o.artist,i+1)).join('')+btn('Ver top 15',()=>showList(t,rs),'link')).join('')
+}
+function streaks25(rs){
+ let last,run=0,longest=0,end,stop,gap=0
+ for(const r of rs){
+ const d=day24(r)
+ if(last===d)continue
+ if(d-last-1>gap){gap=d-last-1;stop=d-1}
+ run=d-last===1?run+1:1
+ if(run>longest){longest=run;end=d}
+ last=d
+ }
+ const span=(e,n)=>n?es((e-n+1)*1440)+' – '+es(e*1440):'Sin pausas entre escuchas'
+ return [['Mayor racha',fmt(longest)+' días',span(end,longest)],['Mayor inactividad',fmt(gap)+' días',span(stop,gap)]]
+}
+function history25(){
+ const yearly=new Map(years.map(y=>[y,[]]))
+ for(let r of rows)yearly.get(r.y).push(r)
+ const wins=new Map,consistent=new Map
+ function add(m,o){m.set(o,(m.get(o)||0)+1)}
+ for(let rs of yearly.values()){
+ let top=rank(rs,0).slice(0,10)
+ add(wins,top[0].o);top.forEach(v=>add(consistent,v.o))
+ }
+ let bestYear=years.reduce((a,b)=>yearly.get(a).length>=yearly.get(b).length?a:b)
+ function trophy(t,o,n,d){return title(t)+item(o,fmt(n),d)}
+ let html=title('Récords musicales')+facts24([['Año récord',String(bestYear),fmt(yearly.get(bestYear).length)+' escuchas'],...peakFacts(rows),...streaks25(rows),['Años registrados',String(years.length),years[0]+' – '+years.at(-1)]])
+ for(let k=0;k<3;k++){
+ let winner,n=0,yr
+ for(let o of library[k].values())for(let [year,value] of Object.entries(o.years))if(value>n){winner=o;n=value;yr=year}
+ html+=trophy(['Artista récord','Álbum récord','Canción récord'][k],winner,n,(k?winner.artist+' · ':'')+yr+' · Escuchas en un año')
+ }
+ html+=title('Mayor obsesión')+onRepeat(rows,2)+title('Fidelidad musical')
+ function most(m,t,d){
+ let [o,n]=[...m].sort((a,b)=>b[1]-a[1]||b[0].n-a[0].n)[0]
+ return trophy(t,o,n,(o.k?o.artist+' · ':'')+d)
+ }
+ return html+most(wins,'Artista dominante','Años como nº 1')+most(consistent,'Artista más constante','Años en el Top 10')+most(new Map([...library[2].values()].map(o=>[o,Object.keys(o.years).length])),'Canción más longeva','Años diferentes con escuchas')+'<p class="mut">La inactividad cuenta días completos entre escuchas. En empates de fidelidad se priorizan las escuchas históricas.</p>'
+}
+function awards24(){
+ let y=years.includes(awardYear)?awardYear:years.at(-1),rs=rows.filter(r=>r.y===y),artists=rank(rs,0)
+ let prev=o=>o.years[y-1]||0,delta=o=>o.years[y]-prev(o)
+ let debuts=artists.filter(a=>first.get(a.o)===y),back=artists.find(a=>first.get(a.o)<y-1&&!prev(a.o))
+ let jump=artists.filter(({o})=>delta(o)>0&&Object.entries(o.years).some(([yr,n])=>+yr<y-1&&n>prev(o))).sort((a,b)=>delta(b.o)-delta(a.o))[0]?.o
+ let breakthrough=artists.find(({o})=>Object.entries(o.years).reduce((sum,[yr,n])=>sum+(+yr<y?n:0),0)<10)
+ function win(label,a,rule){return title(label)+'<small>'+rule+'</small>'+(a?item(a.o,fmt(a.n),pct(a.n/rs.length)+' del año'):'<p class="mut">Sin candidatos</p>')}
+ let html=title('Music Awards',select(years,years.indexOf(y),i=>{awardYear=years[i];render()},'Año de premios'))+
+ '<div class="award24"><small>ARTISTA DEL AÑO　 /　 '+y+'</small><h2>'+esc(artists[0].o.name)+'</h2>'+fmt(artists[0].n)+' escuchas · '+pct(artists[0].n/rs.length)+' del año</div>'+
+ title('Mayor comeback')+(jump?item(jump,'+'+fmt(delta(jump)),'Escuchas · '+(y-1)+' → '+y)+facts24([y-1,y].map(a=>[String(a),fmt(jump.years[a]||0),'escuchas'])):'<p class="mut">Sin candidatos. Se necesitan al menos tres años de historial.</p>')+
+ '<p class="mut">Mayor subida en escuchas frente al año anterior, tras haber bajado respecto a algún año previo. Se cuentan los años tal como están registrados, aunque estén incompletos.</p>'+
+ win('Regreso del año',back,'Más escuchas tras un año natural sin sonar y con historial anterior.')+
+ win('Revelación',debuts[0],fmt(debuts.length)+' artistas debutaron en tu historial.')+
+ win('Breakthrough Artist',breakthrough,'Menos de 10 escuchas antes de '+y+'.')+
+ title('Top del año')+[1,2].map(k=>{let a=rank(rs,k)[0];return item(a.o,fmt(a.n),(k===1?'Álbum':'Canción')+' · '+a.o.artist)}).join('')+
+ title('On Repeat')+'<small>Máximo de escuchas en un día · '+y+'</small>'+[0,1,2].map(k=>onRepeat(rs,k)).join('')+
+ title('Récords de '+y)+facts24([...peakFacts(rs),...streaks25(rs)])
+ return html+title('Todo el historial')+'<details class="panel notes24"><summary>Récords y fidelidad musical</summary>'+history25()+'</details>'+title('Tus logros')+'<div class="shortcuts">'+['Certificaciones','Hitos'].map((s,i)=>btn(s+' ↗',()=>go('All Time',i+3),'quick')).join('')+'</div>'
+}
+function recap(y,period=0,vs=undefined){
+ let options=['Año completo',...months24,'T1 · ene–mar','T2 · abr–jun','T3 · jul–sep','T4 · oct–dic']
+ let filter=r=>!period||(period<=12?+r.m.slice(5)===period:Math.ceil(+r.m.slice(5)/3)===period-12)
+ let rs=y?rows.filter(r=>r.y===y&&filter(r)):rows
+ let tag=y?(period?options[period]+' · ':'')+y:'ALL TIME'
+ const compareYears=years.filter(n=>n!==y)
+ if(vs===undefined)vs=compareYears.includes(y-1)?y-1:0
+ let controls='<div class="controls24">'+select(['Todo el historial',...years],y?years.indexOf(y)+1:0,i=>recap(i?years[i-1]:0,i?period:0),'Año de Wrapped')+(y?select(options,period,i=>recap(y,i,vs),'Periodo de Wrapped'):'')+'</div>'
+ if(!rs.length){popup('Music Wrapped',controls+'<p>No hay escuchas en este periodo. Prueba otro.</p>');return}
+ let storyPage=0
+ const top=labels.map((_,k)=>rank(rs,k).slice(0,5))
+ function slide(i){
+ storyPage=i
+ let before=vs&&y?rows.filter(r=>r.y===vs&&filter(r)):[]
+ let [d,n]=peak24(rs,'d')
+ let parts=[['Tu música en cifras',fmt(rs.length),'scrobbles · '+fmt(counts(rs,'d').size)+' días con música',es(rs[0].t)+' – '+es(rs.at(-1).t)],...top.map((a,k)=>[['Artista','Álbum','Canción'][k]+' nº 1',a[0].o.name,(k?a[0].o.artist+' · ':'')+fmt(a[0].n)+' escuchas',a.slice(1).map((v,j)=>'<p><b>0'+(j+2)+'</b> '+esc(v.o.name)+' <strong>'+fmt(v.n)+'</strong></p>').join(''),a[0].o]),['Tu día récord',pretty24(d),fmt(n)+' escuchas',esc(rank(rs.filter(r=>r.d===d),2)[0].o.name)+' · Tu canción nº 1 ese día']]
+ if(y)parts.push(['Año a año',fmt(rs.length)+' en '+y,before.length?fmt(before.length)+' en '+vs+' · '+(rs.length>before.length?'+':'')+pct(rs.length/before.length-1):vs?'Sin escuchas en ese periodo de '+vs:'Elige otro año',select(['Comparar con…',...compareYears],compareYears.indexOf(vs)+1,j=>{vs=j?compareYears[j-1]:0;show(i)},'Comparar con otro año')+'<p>Se comparan las escuchas registradas en el mismo periodo de cada año. Los años parciales pueden incluir menos días.</p>'])
+ let [t,v,sub,extra,obj]=parts[i]
+ return '<div class="steps24">'+parts.map((_,j)=>btn('<span class="sr24">Historia '+(j+1)+'</span>',()=>show(j),j<=i?'lit':'')).join('')+'</div><div class="scene24" data-page="'+i+'"><small>'+esc(tag)+'　/　'+t+'</small>'+(obj?art(obj):'')+'<h2>'+esc(v)+'</h2><div>'+esc(sub)+'</div><div class="list24">'+extra+'</div></div><div class="buttons24">'+(i?btn('← Anterior',()=>show(i-1)):'')+btn(i===parts.length-1?'Repetir':'Siguiente →',()=>show((i+1)%parts.length),'primary')+'</div>'
+ }
+ const content=()=>{let el=$('stage24');if(el)el.innerHTML=slide(storyPage)}
+ function show(i){storyPage=i;content()}
+ popup('Music Wrapped',controls+'<div id="stage24" aria-live="polite"></div>'+btn('Ver y guardar tarjeta',()=>card24(rs,tag,()=>recap(y,period,vs)),'link'))
+ let stage=$('stage24'),x0,y0
+ stage.ontouchstart=e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY}
+ stage.ontouchend=e=>{let dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-y0)*1.5)show(Math.max(0,Math.min(y?5:4,storyPage+(dx<0?1:-1))))}
+ show(0)
+}
+function jumps24(o){
+ const targets=[['Tu historia','.facts24'],...(o.k===0?[['Discografía','.shelf'],['Canciones','.shelf + .title']]:[[o.k===1?'Canciones':'Últimas escuchas','.notes24 + .title']])]
+ return '<div class="jump24">'+targets.map(([label,selector])=>btn(label,()=>{let el=main.querySelector(selector);if(el)window.scrollTo({top:window.scrollY+el.getBoundingClientRect().top-105,behavior:motionOK()?'smooth':'instant'})},'pill')).join('')+'</div>'
+}
+
+function card24(list,y,back24){
  let top=labels.map((_,i)=>rank(list,i).slice(0,5))
  let canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1920
  let c=canvas.getContext('2d'),g=c.createLinearGradient(0,0,1080,1920)
@@ -291,7 +450,7 @@ function recap(y){
  }
  line(fmt(counts(list,0).size)+' artistas   /   '+fmt(titles(list))+' canciones',72,1860,38)
  let png=canvas.toDataURL('image/png')
- popup('Music Wrapped',select(['Todo el historial',...years],y?years.indexOf(y)+1:0,i=>recap(i?years[i-1]:0),'Periodo de Wrapped')+'<img class="summaryPic" alt="Resumen musical de '+(y||'todo el historial')+'" src="'+png+'"><a class="primary savePic" href="'+png+'" download="Music_Stats_'+(y||'All_Time')+'.png">Descargar tarjeta PNG</a><small>También puedes mantener pulsada la tarjeta para guardarla.</small>')
+ popup('Music Wrapped',btn('← Volver a historias',back24,'link')+'<img class="summaryPic" alt="Resumen musical de '+(y||'todo el historial')+'" src="'+png+'"><a class="primary savePic" href="'+png+'" download="Music_Stats_' +y.replace(/[^a-zA-Z0-9]+/g,'_')+'.png">Descargar tarjeta PNG</a><small>También puedes mantener pulsada la tarjeta para guardarla.</small>')
 }
 function feature(r){
  return '<div class="feature">'+wave()+btn('<div class="record">'+art(r[2])+'</div><div class="track"><small>ÚLTIMA ESCUCHA</small><strong>'+esc(r[2].name)+'</strong><span>'+esc(r[2].artist)+'</span><small>'+es(r.t)+' · '+clock(r.t)+'</small></div>',()=>openItem(r[2]),'now')+'</div>'
@@ -303,7 +462,7 @@ function home(){
  let shortcuts=[['On Repeat',()=>jump('Anual','repeat')],['Breakthrough Artist',()=>jump('Anual','breakthrough')],['Evolución musical',()=>jump('All Time','evolution')],...['Mapa de calor','Artistas olvidados','Certificaciones','Hitos de reproducciones'].map((s,i)=>[s,()=>go('All Time',i+1)])]
  return feature(r)+tiles(['Scrobbles',...labels],[n,library[0].size,library[1].size,titles(rows)])+
  btn('<span>✦ &nbsp; MUSIC WRAPPED</span><span>Mi '+years.at(-1)+' &nbsp; →</span>',()=>recap(years.at(-1)),'wrapBtn')+
- title('Tus números uno','<small>Todo el historial</small>')+leaders(rows)+
+ '<div class="entry24">'+btn('◷ Recuerdos',()=>go('All Time',5),'')+btn('✦ Music Awards',()=>go('All Time',6),'')+'</div>'+title('Tus números uno','<small>Todo el historial</small>')+leaders(rows)+
  '<div class="grid"><div>'+graph(rows)+title('Próximo hito')+'<div class="milestone"><b>'+fmt(target)+' scrobbles</b> · Faltan '+fmt(target-n)+'<div class="line"><i style="width:'+n/target*100+'%"></i></div></div></div><div>'+renderTop(rows,true)+'</div></div>'+
  title('Explorar')+'<div class="shortcuts">'+shortcuts.map(([s,f])=>btn(esc(s)+'<span>↗</span>',f,'quick')).join('')+'</div><div class="row wrap">'+btn(online?'Imágenes automáticas · Activas':'Activar imágenes automáticas',()=>settings(),'link')+btn('Mis fotos de artistas',()=>gallery(),'pill')+'</div>'
 }
@@ -315,7 +474,9 @@ function annual(){
  return title('YEARLY',select(years,years.indexOf(year),i=>{year=years[i];render()},'Año'))+kpis(rs,true)+btn('<span>✦ &nbsp; MUSIC WRAPPED</span><span>'+year+' &nbsp; →</span>',()=>recap(year),'wrapBtn')+leaders(rs)+'<div class="grid"><div>'+graph(rs,true)+'<div id="repeat"></div>'+title('On Repeat')+'<small>Máximo de escuchas en un día</small>'+labels.map((_,k)=>onRepeat(rs,k)).join('')+'<div id="breakthrough"></div>'+title('Breakthrough Artist')+'<small>'+artists.filter(a=>first.get(a.o)===year).length+' artistas nuevos · Menos de 10 escuchas previas para optar al título</small>'+(winner?item(winner.o,fmt(winner.n),pct(winner.n/rs.length)+' del año'):'<p>Sin candidatos</p>')+'</div><div>'+renderTop(rs)+'</div></div>'
 }
 function collection(){
- let out=title('ALL TIME',select(['Ranking','Mapa de calor','Olvidados','Certificaciones','Hitos'],view,i=>{view=i;render()},'Sección'))
+ let out=title('ALL TIME',select(['Ranking','Mapa de calor','Olvidados','Certificaciones','Hitos','Recuerdos','Music Awards'],view,i=>{view=i;render()},'Sección'))
+ if(view===5)return out+memories24()
+ if(view===6)return out+awards24()
  if(view===0){
  let rs=rows.filter(r=>r.y>=low&&r.y<=high)
  return out+'<div class="pair"><label>Desde'+select(years,years.indexOf(low),i=>{low=years[i];high=Math.max(high,low);render()},'Desde')+'</label><label>Hasta'+select(years,years.indexOf(high),i=>{high=years[i];low=Math.min(low,high);render()},'Hasta')+'</label></div>'+kpis(rs,false)+btn('✦  Wrapped de todo el historial  →',()=>recap(0),'wrapBtn')+leaders(rs)+'<div class="grid"><div id="evolution">'+graph(rs)+'</div><div>'+renderTop(rs)+'</div></div>'
@@ -372,7 +533,7 @@ function restoreView(y,x){
  window.scrollTo(0,y)
 }
 let trail=[]
-function openItem(o){trail.push([focusItem,window.scrollY,other,metric,limit,offsets()]);modal.close();other=null;focusItem=o;metric=0;limit=20;render();scrollTo(0,0);enterPage(28)}
+function openItem(o){trail.push([focusItem,window.scrollY,other,metric,limit,offsets(),!!main.querySelector("details[open]")]);modal.close();other=null;focusItem=o;metric=0;limit=20;render();scrollTo(0,0);enterPage(28)}
 let other=null
 function chooseArtist(o){
  const pool=[...library[0].values()].filter(a=>a!==o).sort((a,b)=>b.n-a.n)
@@ -403,8 +564,10 @@ function compare(o){
 }
 function detail(o){
  let rs=byArtist.get(library[0].get(o.key)).filter(r=>r[o.k]===o),pos=1+[...library[o.k].values()].filter(v=>v.n>o.n).length
- let s=btn('← Volver',()=>{let [previous,y,comp,m,l,x]=trail.pop()||[null,0,null,0,20];focusItem=previous;other=comp;metric=m;limit=l;render();restoreView(y,x);enterPage(-22)})+'<section class="profile">'+portrait(o)+'<div class="details">'+title(labels[o.k]+' · #'+fmt(pos),'<span class="badge">'+levels[tier(o.k,o.n)]+'</span>')+'<h1>'+esc(o.name)+'</h1>'+(o.k?btn(esc(o.artist),()=>openItem(library[0].get(o.key)),'link'):'')+'<div class="big">'+fmt(o.n)+'</div><small>Scrobbles · '+pct(o.n/rows.length)+' del historial</small><p class="mut">'+es(o.start)+' — '+es(o.end)+'</p></div></section><div class="panel controls">'+title('Escuchas por año')+chart(rs)+'</div>'
+ let s=btn('← Volver',()=>{let [previous,y,comp,m,l,x,expanded]=trail.pop()||[null,0,null,0,20];focusItem=previous;other=comp;metric=m;limit=l;render();if(expanded&&main.querySelector("details"))main.querySelector("details").open=true;restoreView(y,x);enterPage(-22)})+'<section class="profile">'+portrait(o)+'<div class="details">'+title(labels[o.k]+' · #'+fmt(pos),'<span class="badge">'+levels[tier(o.k,o.n)]+'</span>')+'<h1>'+esc(o.name)+'</h1>'+(o.k?btn(esc(o.artist),()=>openItem(library[0].get(o.key)),'link'):'')+'<div class="big">'+fmt(o.n)+'</div><small>Scrobbles · '+pct(o.n/rows.length)+' del historial</small><p class="mut">'+es(o.start)+' — '+es(o.end)+'</p></div></section><div class="panel controls">'+title('Escuchas por año')+chart(rs)+'</div>'
  if(!o.k){s=s.replace('class="profile">','class="profile artist22">'+btn('Foto',()=>document.querySelector('.artist22').classList.toggle('editing'),'pill edit22')).replace('</section>',other?'</section>'+compare(o):compare(o)+'</section>');let yearsList=years.filter(y=>o.years[y]);s+=title('Posición anual')+'<div class="scroll"><table><tr>'+yearsList.map(y=>'<th>'+y+'</th>').join('')+'</tr><tr>'+yearsList.map(y=>'<td>#'+(1+[...library[0].values()].filter(a=>a.years[y]>o.years[y]).length)+'</td>').join('')+'</tr></table></div>'}
+ s=s.replace('<div class="panel controls">',jumps24(o)+'<div class="panel controls">');s+=deep24(o,rs)
+ if(o.k===1)return s
  if(o.k===2)return s+title('Últimas escuchas')+rs.slice(-20).reverse().map(r=>'<div class="item"><span class="info">'+es(r.t)+'</span>'+clock(r.t)+'</div>').join('')
  if(!o.k)return s+libraryShelf(rs)
  return s+'<div class="grid">'+(o.k?[2]:[2,1]).map(k=>'<div>'+title(labels[k])+rank(rs,k).slice(0,20).map((a,i)=>item(a.o,fmt(a.n),'',i+1)).join('')+'</div>').join('')+'</div>'
@@ -423,6 +586,7 @@ function render(){
  let field=$('search');field.value=query;field.oninput=()=>{query=field.value;limit=20;results()};results();if(screen==='Buscar'&&!query)field.focus({preventScroll:true})
  }else main.innerHTML=(focusItem?detail(focusItem):screen==='Inicio'?home():screen==='Anual'?annual():collection())+'<div class="mut foot">Historial hasta el '+es(rows.at(-1).t)+'</div>'
 }
+document.addEventListener('change',e=>{if(e.target.id==='memDay'&&e.target.value){memDate=e.target.value;render()}})
 function welcome(msg=''){
  actions=[]
  main.innerHTML='<section class="panel welcome"><div class="feature">'+wave()+'<strong>Tu música,<br>en cifras.</strong></div><h1 style="margin-top:24px">Tu historial de Last.fm</h1><p>Elige tu CSV completo de recenttracks. Si lo guardas en Google Drive, selecciónalo desde Archivos.</p>'+btn('Elegir CSV completo',()=>upload.click(),'primary')+'<p class="mut" role="status">'+esc(msg)+'</p><p class="mut">El historial se procesa en este dispositivo. Para actualizarlo, vuelve a importar el CSV desde Datos. Conserva siempre el original.</p></section>'
@@ -432,7 +596,7 @@ function libraryShelf(rs){
  return title('Discografía','<small>'+discs.length+' álbumes</small>')+'<div class="shelf" tabindex="0">'+discs.map(({o,n})=>btn(art(o)+'<b>'+esc(o.name)+'</b><small>'+fmt(n)+' escuchas</small>',()=>openItem(o),'disc22')).join('')+'</div>'+title('Canciones más escuchadas')+rank(rs,2).slice(0,20).map((a,i)=>item(a.o,fmt(a.n),'',i+1)).join('')
 }
 function info22(){
- return '<div class="version22"><b>Music Stats · v2.3</b><p>Última escucha · '+es(rows.at(-1).t)+' · '+clock(rows.at(-1).t)+'</p><p id="count22">Contando fotos…</p>'+btn('Buscar actualizaciones',check22,'pill')+'<div role="status" id="check22"></div></div>'
+ return '<div class="version22"><b>Music Stats · v2.4.1</b><p>Última escucha · '+es(rows.at(-1).t)+' · '+clock(rows.at(-1).t)+'</p><p id="count22">Contando fotos…</p>'+btn('Buscar actualizaciones',check22,'pill')+'<div role="status" id="check22"></div></div>'
 }
 async function check22(){
  const target=$('check22')
@@ -445,7 +609,7 @@ async function check22(){
  if(!res.ok)throw Error()
  const text=await res.text(),m=text.match(/<small>v([0-9]+(?:[.][0-9]+)+)<\/small>/)
  if(!m||!text.includes('MUSIC STATS'))throw Error()
- const v=m[1].split('.').map(Number),delta=v.map((n,i)=>n-([2,3][i]||0)).find(Boolean)||0
+ const v=m[1].split('.').map(Number),delta=v.map((n,i)=>n-([2,4,1][i]||0)).find(Boolean)||0
  if(delta<=0){target.textContent=delta?'GitHub todavía muestra una versión anterior.':'Tienes la última versión publicada.';return}
  target.textContent='Disponible · v'+m[1]+' '
  const b=document.createElement('button');b.className='pill';b.textContent='Actualizar ahora'
