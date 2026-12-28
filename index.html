@@ -224,8 +224,8 @@ main:has(.top25) .chart .hot i{background:var(--peak)}
 .trend25 .title strong{color:var(--green)}.profile.artist22 .portrait .art img{transition:none}
 @media(min-width:700px){.trend25 svg{zoom:1.45}}
 @media(max-width:385px){.top25 .pill{padding:7px 9px}.jump24 .pill{font-size:12px;padding:8px}}
-</style>
-<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v2.5</small><button id="themeSwitch" class="ico"></button><div id="actions"></div></header>
+nav[hidden]{display:none!important}</style>
+<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v2.5.1</small><button id="themeSwitch" class="ico"></button><div id="actions"></div></header>
 <main id="main">Cargando tus escuchas…</main><nav id="nav"></nav><dialog id="modal"></dialog><input id="upload" type="file" accept=".csv,text/csv" hidden><script>;(()=>{
 const $=id=>document.getElementById(id),main=$('main'),nav=$('nav'),modal=$('modal'),upload=$('upload')
 const icons={Inicio:'M3 10 12 3 21 10V21H15V14H9V21H3Z',Anual:'M5 4H19Q21 4 21 6V19Q21 21 19 21H5Q3 21 3 19V6Q3 4 5 4M3 9H21M8 2V6M16 2V6M8 14H9M14 14H15M8 17H9', 'All Time':'M4 20V12M10 20V4M16 20V8M22 20V15',Artistas:'M16 21V19Q16 15 9 15T2 19V21M13 7A4 4 0 1 1 5 7A4 4 0 1 1 13 7M17 4Q23 8 17 11M19 15Q23 16 22 21',Buscar:'M18 10A8 8 0 1 1 2 10A8 8 0 1 1 18 10M16 16L22 22',Datos:'M12 16V3M7 8L12 3L17 8M3 14V19Q3 21 5 21H19Q21 21 21 19V14',Cerrar:'M6 6L18 18M6 18L18 6'}
@@ -753,14 +753,14 @@ function render(){
 document.addEventListener('change',e=>{if(e.target.id==='memDay'&&e.target.value){memDate=e.target.value;render()}})
 function welcome(msg=''){
  actions=[]
- main.innerHTML='<section class="panel welcome"><div class="feature">'+wave()+'<strong>Tu música,<br>en cifras.</strong></div><h1 style="margin-top:24px">Tu historial de Last.fm</h1><p>Elige tu CSV completo de recenttracks. Si lo guardas en Google Drive, selecciónalo desde Archivos.</p>'+btn('Elegir CSV completo',()=>upload.click(),'primary')+'<p class="mut" role="status">'+esc(msg)+'</p><p class="mut">El historial se procesa en este dispositivo. Para actualizarlo, vuelve a importar el CSV desde Datos. Conserva siempre el original.</p></section>'
+ main.innerHTML='<section class="panel welcome"><div class="feature">'+wave()+'<strong>Tu música,<br>en cifras.</strong></div><h1 style="margin-top:24px">Tu historial de Last.fm</h1><p>Elige tu CSV completo de recenttracks. Si lo guardas en Google Drive, selecciónalo desde Archivos.</p>'+btn('Elegir CSV completo',()=>upload.click(),'primary')+'<p class="mut" role="status">'+esc(msg)+'</p><p class="mut">El historial se procesa en este dispositivo. Para actualizarlo, vuelve a importar el CSV desde Datos. Conserva siempre el original.</p>'+btn('Buscar actualizaciones',check22,'pill')+'<div role="status" id="check22"></div></section>'
 }
 function libraryShelf(rs){
  const discs=rank(rs,1)
  return title('Discografía','<small>'+discs.length+' álbumes</small>')+'<div class="shelf" tabindex="0">'+discs.map(({o,n})=>btn(art(o)+'<b>'+esc(o.name)+'</b><small>'+fmt(n)+' escuchas</small>',()=>openItem(o),'disc22')).join('')+'</div>'+title('Canciones más escuchadas')+rank(rs,2).slice(0,20).map((a,i)=>item(a.o,fmt(a.n),'',i+1)).join('')
 }
 function info22(){
- return '<div class="version22"><b>Music Stats · v2.5</b><p>Última escucha · '+es(rows.at(-1).t)+' · '+clock(rows.at(-1).t)+'</p><p id="count22">Contando fotos…</p>'+btn('Buscar actualizaciones',check22,'pill')+'<div role="status" id="check22"></div></div>'
+ return '<div class="version22"><b>Music Stats · v2.5.1</b><p>Última escucha · '+es(rows.at(-1).t)+' · '+clock(rows.at(-1).t)+'</p><p id="count22">Contando fotos…</p>'+btn('Buscar actualizaciones',check22,'pill')+'<div role="status" id="check22"></div></div>'
 }
 async function check22(){
  const target=$('check22')
@@ -773,7 +773,7 @@ async function check22(){
  if(!res.ok)throw Error()
  const text=await res.text(),m=text.match(/<small>v([0-9]+(?:[.][0-9]+)+)<\/small>/)
  if(!m||!text.includes('MUSIC STATS'))throw Error()
- const v=m[1].split('.').map(Number),delta=v.map((n,i)=>n-([2,5][i]||0)).find(Boolean)||0
+ const v=m[1].split('.').map(Number),delta=v.map((n,i)=>n-([2,5,1][i]||0)).find(Boolean)||0
  if(delta<=0){target.textContent=delta?'GitHub todavía muestra una versión anterior.':'Tienes la última versión publicada.';return}
  target.textContent='Disponible · v'+m[1]+' '
  const b=document.createElement('button');b.className='pill';b.textContent='Actualizar ahora'
@@ -785,7 +785,7 @@ function settings(msg=''){
  privatePics().then(m=>{if($('count22'))$('count22').textContent='Fotos propias · '+m.size}).catch(()=>{if($('count22'))$('count22').textContent='Fotos locales no disponibles'})
  if(!rows.length)return welcome(msg)
 
- popup('Tus datos',info22()+btn('Mis fotos de artistas · Copias',()=>gallery(),'primary')+'<p>Álbumes con ID del CSV · <b>'+fmt([...library[1].values()].filter(a=>a.mbid).length)+' de '+fmt(library[1].size)+'</b></p>'+imageToggle()+'<p>'+fmt(rows.length)+' escuchas · '+es(rows.at(-1).t)+'</p><p class="mut">Hora de Madrid. Se conservan las repeticiones del registro. Las canciones se agrupan por artista y título.</p><p>Actualizar desde Last.fm</p><p class="mut">Selecciona tu CSV completo de recenttracks, con la columna uts. Sustituye la vista de este navegador. El archivo se procesa en tu dispositivo y no modifica el Excel.</p>'+btn('Elegir CSV completo',()=>upload.click(),'primary')+(imported?btn('Borrar historial local',()=>{if(!confirm('¿Borrar la copia de este navegador? El CSV original se conservará.'))return;localStorage.removeItem('musicStatsLocalV1');location.reload()},'link'):'')+'<p role="status">'+esc(msg)+'</p>')
+ popup('Tus datos','<p role="status"><b>'+esc(msg||saveState)+'</b></p>'+info22()+btn('Mis fotos de artistas · Copias',()=>gallery(),'primary')+'<p>Álbumes con ID del CSV · <b>'+fmt([...library[1].values()].filter(a=>a.mbid).length)+' de '+fmt(library[1].size)+'</b></p>'+imageToggle()+'<p>'+fmt(rows.length)+' escuchas · '+es(rows.at(-1).t)+'</p><p class="mut">Hora de Madrid. Se conservan las repeticiones del registro. Las canciones se agrupan por artista y título.</p><p>Actualizar desde Last.fm</p><p class="mut">Selecciona tu CSV completo de recenttracks, con la columna uts. Sustituye la vista de este navegador. El archivo se procesa en tu dispositivo y no modifica el Excel.</p>'+btn('Elegir CSV completo',()=>upload.click(),'primary')+(imported?btn('Borrar historial local',erase251,'link'):''))
 }
 function validRef(x){return /^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(x||'')}
 function parseCSV(s){
@@ -806,10 +806,74 @@ function parseCSV(s){
  if(!data.length || (rows.length&&(data.length<rows.length||data[0][0]>rows[0].t||data.at(-1)[0]<rows.at(-1).t)))throw Error('Parece que falta parte del historial. Descarga todas tus escuchas desde el inicio.')
  return [[...dict.keys()],data,[...refs.values()].filter(Boolean)]
 }
-upload.onchange=async()=>{let file=upload.files[0];if(!file)return;upload.value='';settings('Leyendo tu historial…');try{let data=parseCSV(await file.text());let msg='Actualizado en este navegador.';try{localStorage.setItem('musicStatsLocalV1',JSON.stringify(data));imported=true}catch{msg='Actualización temporal. No hay espacio para guardarla.'}lookups.clear();misses.clear();skippedRefs.clear();prepare(data);go('Inicio');settings(msg)}catch(e){settings(e.message)}}
-function start(){
- try{let data=JSON.parse(localStorage.getItem('musicStatsLocalV1'));if(data){prepare(data);imported=true;render();return}}catch{}
- welcome()
+const oldKey='musicStatsLocalV1'
+let saving251=false,saveState='Sin copia verificada'
+function historyDB(action,payload){
+ return new Promise((ok,no)=>{
+ let req=indexedDB.open('MusicStatsHistory',1)
+ req.onupgradeneeded=()=>req.result.createObjectStore('history')
+ req.onerror=()=>no(req.error)
+ req.onblocked=()=>no(Error('Cierra las otras ventanas de Music Stats.'))
+ req.onsuccess=()=>{
+ const db=req.result
+ try{
+ const tx=db.transaction('history',action==='read'?'readonly':'readwrite'),st=tx.objectStore('history')
+ const q=action==='read'?st.get('latest'):action==='delete'?st.delete('latest'):st.put(payload,'latest')
+ tx.oncomplete=()=>{db.close();ok(q.result)}
+ tx.onabort=()=>{db.close();no(tx.error)}
+ }catch(e){db.close();no(e)}
+ }
+ })
+}
+async function persist251(text){
+ await historyDB('write',text)
+ if(await historyDB('read')!==text)throw Error('No se pudo verificar la copia.')
+ saveState='✓ Historial guardado y verificado en este dispositivo'
+ try{localStorage.removeItem(oldKey)}catch{}
+}
+async function erase251(){
+ if(saving251||!confirm('¿Borrar la copia del historial en este dispositivo? Conservarás el CSV original y las fotos.'))return
+ try{await historyDB('delete');localStorage.removeItem(oldKey);location.reload()}catch{alert('No se pudo confirmar el borrado. Vuelve a abrir la app.')}
+}
+function busy251(t){
+ saving251=true;upload.disabled=true
+ if(modal.open)modal.close()
+ main.innerHTML='<section class="panel" role="status"><h2>'+esc(t)+'</h2><p>Mantén la app abierta hasta que termine.</p></section>'
+ nav.hidden=true;$('actions').innerHTML=''
+}
+function done251(){saving251=false;upload.disabled=false;nav.hidden=false}
+upload.onchange=async()=>{
+ const file=upload.files[0];if(!file||saving251)return
+ upload.value='';busy251('Leyendo y guardando el historial…')
+ let data
+ try{data=parseCSV(await file.text())}
+ catch(e){done251();if(rows.length)render();settings(e.message);return}
+ let message=''
+ try{await persist251(JSON.stringify(data))}
+ catch(e){
+ message='No se ha podido verificar el guardado. Conserva el CSV. Comprueba el espacio del iPhone y vuelve a importarlo. '+(e.name||'')
+ done251()
+ if(rows.length){render();settings(message)}else welcome(message)
+ return
+ }
+ done251();lookups.clear();misses.clear();skippedRefs.clear();prepare(data);imported=true;go('Inicio');settings()
+}
+async function start(){
+ busy251('Abriendo tu historial…')
+ let text,legacy=false,problem=false
+ try{text=await historyDB('read')}catch{problem=true}
+ if(!text)try{text=localStorage.getItem(oldKey);legacy=!!text}catch{problem=true}
+ if(!text){done251();welcome(problem?'No se pudo abrir el almacenamiento. Cierra y vuelve a abrir Music Stats antes de importar.':'');return}
+ try{
+ const data=JSON.parse(text)
+ if(!data?.[1]?.length)throw Error()
+ prepare(data)
+ if(legacy){
+ try{await persist251(text)}catch{saveState='Se ha abierto la copia antigua. No se pudo migrar. Conserva el CSV.'}
+ }else saveState='✓ Historial recuperado del dispositivo'
+ imported=true;done251();render()
+ if(legacy&&!saveState.startsWith("✓"))settings()
+ }catch(e){done251();welcome('No se pudo abrir el historial. La copia sigue guardada. Vuelve a abrir la app o importa el CSV completo.')}
 }
 let online=false
 try{online=localStorage.getItem('msPics')==='yes'}catch{}
