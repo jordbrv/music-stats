@@ -183,8 +183,49 @@ nav button.active:has(.navGlow):before{display:none}
 @media(max-width:600px){dialog:has(#stage24)[open]{height:100dvh;max-height:100dvh;border-radius:0;padding-top:calc(10px + env(safe-area-inset-top))}.scene24{padding:20px}.scene24 h2{margin:5px 0}.scene24 .art[data-pic]{width:min(32%,14dvh)}}
 @media(prefers-reduced-motion:no-preference){.scene24{animation:sheetUp .3s ease-out}}
 .jump24{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.jump24 .pill{flex:1;font-size:13px;white-space:nowrap;min-height:40px;padding:8px 10px}
-.notes24 .title h2{font-size:18px}.notes24 .facts24>div{padding:10px;background:var(--soft)}.notes24 .facts24 strong{font-size:16px}.entry24 button{font-size:14px;padding:14px 5px}</style>
-<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v2.4.1</small><button id="themeSwitch" class="ico"></button><div id="actions"></div></header>
+.notes24 .title h2{font-size:18px}.notes24 .facts24>div{padding:10px;background:var(--soft)}.notes24 .facts24 strong{font-size:16px}.entry24 button{font-size:14px;padding:14px 5px}.pods25{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:16px;margin:15px 0}
+.pod25{background:var(--bg);padding:15px;border-radius:22px;min-width:0}.pod25 .title{margin-top:0}.pod25 p{font-size:13px;line-height:1.45}
+.pod25 .item:first-of-type{background:linear-gradient(115deg,#113762,#155d70);color:white;min-height:84px}
+.pod25 .item:first-of-type :is(small,b,.num,.rank){color:white}
+.pod25 .item:first-of-type .art{width:53px;height:53px}
+.pod25:last-child .item:first-of-type{background:linear-gradient(120deg,#343b78,#684a9e)}
+body:has(.top25) header{display:none}
+body:has(.top25){background:linear-gradient(175deg,color-mix(in srgb,var(--mood25,#297897) 34%,var(--paper)),color-mix(in srgb,var(--mood25,#297897) 6%,var(--paper)) 86vh);min-height:100vh}
+.top25{position:sticky;z-index:5;top:0;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;display:flex;align-items:center;gap:6px;margin:0 -16px;background:linear-gradient(#05132675,transparent);color:white}
+.top25 b{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:0}
+.top25 .pill,.artist22 .edit22{min-height:39px;background:#0b1c369c;color:white;border:1px solid #ffffff25;font-weight:600;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:8px 12px}
+.top25 .star25{font-size:21px;color:#ffe49e}
+.top25.glass25{background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(25px);-webkit-backdrop-filter:blur(25px);color:var(--ink)}.glass25 b{opacity:1;font-size:14px}
+main .top25+.profile{margin:calc(-57px - env(safe-area-inset-top)) -16px 0;border-radius:0;box-shadow:none;padding-top:calc(78px + env(safe-area-inset-top));padding-bottom:38px;mask-image:linear-gradient(black 88%,transparent);-webkit-mask-image:linear-gradient(black 88%,transparent)}
+main .top25+.artist22{padding-top:0}
+main .artist22 .details{padding-top:clamp(275px,80vw,420px);padding-bottom:15px}
+main .artist22 .details h1{font-size:clamp(36px,8.5vw,62px)}
+main .artist22 .edit22{top:calc(69px + env(safe-area-inset-top));right:14px}
+main .artist22 .portrait>div{top:calc(116px + env(safe-area-inset-top));max-height:calc(100% - 135px)}
+main .artist22 .portrait .art[data-pic]{height:91%;transform:translateY(var(--shift25,0px));mask-image:linear-gradient(black 48%,transparent 99%);-webkit-mask-image:linear-gradient(black 48%,transparent 99%)}
+main .artist22 .haze{mask-image:linear-gradient(transparent 37%,black 78%);-webkit-mask-image:linear-gradient(transparent 37%,black 78%)}
+main .artist22 .portrait .art img,.frame25 .art img{object-position:var(--pos25,50% 32%);transform-origin:var(--pos25,50% 32%);transform:scale(var(--zoom25,1));animation:none}
+.frame25 .art[data-pic]{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:18px}
+main .profile:not(.artist22) .portrait{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+main .profile:not(.artist22) .portrait .art[data-pic]{width:min(72%,320px);border-radius:16px;box-shadow:0 12px 32px #0005}
+main .profile:not(.artist22) .portrait>div{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;font-size:12px}
+main .profile:not(.artist22) .portrait>div>b{display:none}
+main .profile:not(.artist22) .haze:after{background:linear-gradient(#0b173857,#0f2136eb)}
+main .profile:not(.artist22) .big,main .profile:not(.artist22) h1{color:white}
+.trend25{margin:14px 0}.trend25 .title{margin-top:0}.trend25 svg{display:block;color:var(--green);max-width:none;fill:currentColor}.trend25 text{fill:var(--ink);font:600 12px system-ui;text-anchor:middle}.trend25 .scroll{overflow-x:auto}
+.eras25>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}.eras25 span{text-align:right}
+.saved25 .disc22{flex-basis:108px}.saved25 small{white-space:nowrap;max-width:100%;text-overflow:ellipsis;overflow:hidden}
+main:has(.top25) .chart i{background:color-mix(in srgb,var(--mood25,var(--bar)) 58%,var(--blue))}
+main:has(.top25) .chart .hot i{background:var(--peak)}
+@media(max-width:600px){main:has(.top25){padding-inline:16px}.top25 .pill{font-size:13px}.top25 .star25{font-size:20px}.jump24{margin-top:0}.pod25{padding:12px}.profile:not(.artist22) .details{text-align:center}}
+@media(min-width:821px){main .artist22 .portrait .art[data-pic]{mask-image:linear-gradient(90deg,transparent,black 30%);-webkit-mask-image:linear-gradient(90deg,transparent,black 30%)}main .artist22 .haze{mask-image:linear-gradient(110deg,black 25%,transparent 72%);-webkit-mask-image:linear-gradient(110deg,black 25%,transparent 72%)}}
+@media(prefers-reduced-motion:no-preference){.top25 b{transition:opacity .2s}.top25{transition:background .22s}}
+.trend25 text{font-size:10px}.trend25 .scroll{padding:5px 0}.trend25 svg{margin:auto}
+.trend25 .title strong{color:var(--green)}.profile.artist22 .portrait .art img{transition:none}
+@media(min-width:700px){.trend25 svg{zoom:1.45}}
+@media(max-width:385px){.top25 .pill{padding:7px 9px}.jump24 .pill{font-size:12px;padding:8px}}
+</style>
+<body><header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjYzZhNWZmIiByeD0iMTciLz48cGF0aCBzdHJva2U9IiMxODEzMjkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTIgMzB2N20xMC0xNnYyNG0xMC0zM3Y0MG0xMC0zMXYyMG0xMC0xNXY4Ii8+PC9zdmc+Cg==" width="32" height="32" alt=""><b>MUSIC STATS</b><small>v2.5</small><button id="themeSwitch" class="ico"></button><div id="actions"></div></header>
 <main id="main">Cargando tus escuchas…</main><nav id="nav"></nav><dialog id="modal"></dialog><input id="upload" type="file" accept=".csv,text/csv" hidden><script>;(()=>{
 const $=id=>document.getElementById(id),main=$('main'),nav=$('nav'),modal=$('modal'),upload=$('upload')
 const icons={Inicio:'M3 10 12 3 21 10V21H15V14H9V21H3Z',Anual:'M5 4H19Q21 4 21 6V19Q21 21 19 21H5Q3 21 3 19V6Q3 4 5 4M3 9H21M8 2V6M16 2V6M8 14H9M14 14H15M8 17H9', 'All Time':'M4 20V12M10 20V4M16 20V8M22 20V15',Artistas:'M16 21V19Q16 15 9 15T2 19V21M13 7A4 4 0 1 1 5 7A4 4 0 1 1 13 7M17 4Q23 8 17 11M19 15Q23 16 22 21',Buscar:'M18 10A8 8 0 1 1 2 10A8 8 0 1 1 18 10M16 16L22 22',Datos:'M12 16V3M7 8L12 3L17 8M3 14V19Q3 21 5 21H19Q21 21 21 19V14',Cerrar:'M6 6L18 18M6 18L18 6'}
@@ -194,7 +235,7 @@ const date=t=>new Date(t*60000).toISOString(),es=t=>date(t).slice(0,10).split('-
 let rows=[],years,year,low,high,first,all,byArtist,library,imported=false,screen='Inicio',kind=0,mode=0,limit=20,query='',focusItem=null,metric=0,view=0,cert=0,months=12,min=100
 const labels=['Artistas','Álbumes','Canciones'],levels=['','Bronce','Plata','Oro','Platino','Diamante'],cuts=[[100,500,1000,2500,5000],[50,100,250,500,1000],[25,50,100,150,250]],tier=(k,n)=>cuts[k].filter(x=>n>=x).length
 const counts=(rs,key)=>{let a=new Map;for(let r of rs)a.set(r[key],(a.get(r[key])||0)+1);return a}
-function prepare([dict,plays,albumRefs=[]]){
+function prepare([dict,plays,albumRefs=[]]){catalog25=null;places25.clear();
  const lower=dict.map(x=>x.toLowerCase()),ids=new Map;rows=[];first=new Map;byArtist=new Map;library=[new Map,new Map,new Map]
  for(let [t,a,b,c] of plays){
  let iso=date(t),yr=+iso.slice(0,4),keys=[lower[a],JSON.stringify([lower[a],lower[b]]),JSON.stringify([lower[a],lower[c]])]
@@ -276,7 +317,7 @@ function tint(el,img){
  let rgb=[a[i],a[i+1],a[i+2]],w=Math.max(...rgb)-Math.min(...rgb)
  if(w>best){best=w;color='rgb('+rgb.join(',')+')'}
  }
- if(best>25)parent.style.setProperty('--tone',color)
+ if(best>25){parent.style.setProperty('--tone',color);if(parent.matches('.profile')&&parent.isConnected)document.body.style.setProperty('--mood25',color)}
  }catch{}
 }
 function wave(){
@@ -366,25 +407,150 @@ function history25(){
  }
  return html+most(wins,'Artista dominante','Años como nº 1')+most(consistent,'Artista más constante','Años en el Top 10')+most(new Map([...library[2].values()].map(o=>[o,Object.keys(o.years).length])),'Canción más longeva','Años diferentes con escuchas')+'<p class="mut">La inactividad cuenta días completos entre escuchas. En empates de fidelidad se priorizan las escuchas históricas.</p>'
 }
-function awards24(){
- let y=years.includes(awardYear)?awardYear:years.at(-1),rs=rows.filter(r=>r.y===y),artists=rank(rs,0)
- let prev=o=>o.years[y-1]||0,delta=o=>o.years[y]-prev(o)
- let debuts=artists.filter(a=>first.get(a.o)===y),back=artists.find(a=>first.get(a.o)<y-1&&!prev(a.o))
- let jump=artists.filter(({o})=>delta(o)>0&&Object.entries(o.years).some(([yr,n])=>+yr<y-1&&n>prev(o))).sort((a,b)=>delta(b.o)-delta(a.o))[0]?.o
- let breakthrough=artists.find(({o})=>Object.entries(o.years).reduce((sum,[yr,n])=>sum+(+yr<y?n:0),0)<10)
- function win(label,a,rule){return title(label)+'<small>'+rule+'</small>'+(a?item(a.o,fmt(a.n),pct(a.n/rs.length)+' del año'):'<p class="mut">Sin candidatos</p>')}
- let html=title('Music Awards',select(years,years.indexOf(y),i=>{awardYear=years[i];render()},'Año de premios'))+
- '<div class="award24"><small>ARTISTA DEL AÑO　 /　 '+y+'</small><h2>'+esc(artists[0].o.name)+'</h2>'+fmt(artists[0].n)+' escuchas · '+pct(artists[0].n/rs.length)+' del año</div>'+
- title('Mayor comeback')+(jump?item(jump,'+'+fmt(delta(jump)),'Escuchas · '+(y-1)+' → '+y)+facts24([y-1,y].map(a=>[String(a),fmt(jump.years[a]||0),'escuchas'])):'<p class="mut">Sin candidatos. Se necesitan al menos tres años de historial.</p>')+
- '<p class="mut">Mayor subida en escuchas frente al año anterior, tras haber bajado respecto a algún año previo. Se cuentan los años tal como están registrados, aunque estén incompletos.</p>'+
- win('Regreso del año',back,'Más escuchas tras un año natural sin sonar y con historial anterior.')+
- win('Revelación',debuts[0],fmt(debuts.length)+' artistas debutaron en tu historial.')+
- win('Breakthrough Artist',breakthrough,'Menos de 10 escuchas antes de '+y+'.')+
- title('Top del año')+[1,2].map(k=>{let a=rank(rs,k)[0];return item(a.o,fmt(a.n),(k===1?'Álbum':'Canción')+' · '+a.o.artist)}).join('')+
- title('On Repeat')+'<small>Máximo de escuchas en un día · '+y+'</small>'+[0,1,2].map(k=>onRepeat(rs,k)).join('')+
- title('Récords de '+y)+facts24([...peakFacts(rs),...streaks25(rs)])
- return html+title('Todo el historial')+'<details class="panel notes24"><summary>Récords y fidelidad musical</summary>'+history25()+'</details>'+title('Tus logros')+'<div class="shortcuts">'+['Certificaciones','Hitos'].map((s,i)=>btn(s+' ↗',()=>go('All Time',i+3),'quick')).join('')+'</div>'
+let recent25=read25('recent',[]),fav25=read25('favorites',[]),frames25=read25('frames',{}),catalog25,places25=new Map,source25,raf25
+function read25(k,d){try{return JSON.parse(localStorage['music25'+k])??d}catch{return d}}
+function keep25(k,v){try{localStorage['music25'+k]=JSON.stringify(v)}catch{alert('Sin espacio para guardar la preferencia en este navegador.')}}
+function seen25(o){
+ const key=photoKey(o)
+ recent25=[key,...recent25.filter(k=>k!==key)].slice(0,12);keep25('recent',recent25)
 }
+function saved25(){
+ if(!catalog25)catalog25=new Map([...all.values()].map(o=>[photoKey(o),o]))
+ const group=(t,keys)=>{
+ let a=keys.map(k=>catalog25.get(k)).filter(Boolean)
+ return !a.length?'':title(t)+'<div class="shelf saved25">'+a.map(o=>btn(art(o)+'<b>'+esc(o.name)+'</b><small>'+esc(o.k?o.artist:'Artista')+'</small>',()=>openItem(o),'disc22')).join('')+'</div>'
+ }
+ return group('Favoritos',fav25)+group('Vistos recientemente',recent25)
+}
+function places(o){
+ if(!places25.has(o.k)){
+ let map=new Map
+ for(let y of years){
+ let ordered=[...library[o.k].values()].filter(a=>a.years[y]).sort((a,b)=>b.years[y]-a.years[y]),pos=0,last=0
+ ordered.forEach((v,i)=>{if(v.years[y]!==last)pos=i+1;last=v.years[y];if(!map.has(v))map.set(v,{});map.get(v)[y]=pos})
+ }
+ places25.set(o.k,map)
+ }
+ return places25.get(o.k).get(o)
+}
+function awards25(rs){
+ let list=rank(rs,0),y=year
+ const before=o=>Object.keys(o.years).filter(k=>+k<y).reduce((s,k)=>s+o.years[k],0)
+ const prev=o=>o.years[y-1]||0,gain=o=>o.years[y]-prev(o)
+ let comebacks=list.filter(({o})=>gain(o)>0&&years.some(k=>k<y-1&&o.years[k]>prev(o)&&places(o)[k]<=30)).sort((a,b)=>gain(b.o)-gain(a.o))
+ function podium(t,a,rule='',jump=false){
+ return '<section class="pod25">'+title(t)+(rule?'<p class="mut">'+rule+'</p>':'')+(a.length?a.slice(0,3).map(({o,n},i)=>item(o,jump?'+'+fmt(gain(o)):fmt(n),jump?fmt(prev(o))+' → '+fmt(n)+' escuchas':(o.k?o.artist+' · ':'')+pct(n/rs.length)+' del año',i+1)).join(''):'<p>Sin candidatos este año.</p>')+'</section>'
+ }
+ return '<div class="award24"><small>YEARLY　 /　 '+year+'</small><h2>Music Awards</h2>'+fmt(rs.length)+' escuchas · '+es(rs[0].t)+' – '+es(rs.at(-1).t)+'</div><div class="pods25">'+podium('Artist of the Year',list)+podium('Album of the Year',rank(rs,1))+podium('Song of the Year',rank(rs,2))+podium('Breakthrough Artist',list.filter(x=>before(x.o)<10),'Menos de 10 escuchas antes de '+y+'.')+podium('Biggest Comeback',comebacks,'Top 30 en un año anterior a '+(y-1)+', con más escuchas entonces que en '+(y-1)+'. Ordenado por la subida en '+y+' frente a '+(y-1)+'. Se usan los datos disponibles, incluso en años parciales.',true)+'</div>'
+}
+function annual(){
+ let rs=rows.filter(r=>r.y===year)
+ let out=title('YEARLY',select(years,years.indexOf(year),i=>{year=years[i];render()},'Año'))+tabs(['Resumen','Music Awards'],view,i=>{view=i;render();enterPage(i?14:-14)})
+ if(view)return out+awards25(rs)
+ return out+kpis(rs,true)+btn('<span>✦ &nbsp; MUSIC WRAPPED</span><span>'+year+' &nbsp; →</span>',()=>recap(year),'wrapBtn')+leaders(rs)+'<div class="grid"><div>'+graph(rs,true)+'<div id="repeat"></div>'+title('On Repeat')+'<small>Máximo de escuchas en un día</small>'+labels.map((_,k)=>onRepeat(rs,k)).join('')+title('Récords de '+year)+facts24([...peakFacts(rs),...streaks25(rs)])+'</div><div>'+renderTop(rs)+'</div></div>'
+}
+function career25(o,rs){
+ let p=places(o),peak=Math.min(...Object.values(p)),best=years.filter(y=>p[y]===peak),worst=Math.max(2,...Object.values(p))
+ const w=Math.max(288,years.length*35),step=w/years.length
+ let path='',dots='',start=true
+ for(let [i,y] of years.entries()){
+ let x=(i+.5)*step,z=p[y],h=25+88*((z||1)-1)/(worst-1)
+ dots+='<text x="'+x+'" y="140">'+y+'</text>'
+ if(!z){start=true;dots+='<text x="'+x+'" y="85">—</text>';continue}
+ path+=(start?'M':'L')+x+' '+h+' ';start=false
+ dots+='<circle cx="'+x+'" cy="'+h+'" r="'+(z===peak?5:3.5)+'"/><text x="'+x+'" y="'+(h-10)+'">#'+z+'</text>'
+ }
+ let html='<div class="panel trend25">'+title('Posición anual','<strong>Peak #'+peak+'</strong>')+'<small>Mejor puesto · '+best.join(', ')+'</small><div class="scroll"><svg style="width:'+w+'px;height:152px" width="'+w+'" height="152" role="img" aria-label="'+years.map(y=>y+' '+(p[y]?'puesto '+p[y]:'sin escuchas')).join(', ')+'"><path d="'+path+'" stroke="currentColor" fill="none" stroke-width="2.5"/>'+dots+'</svg></div><small>Entre '+labels[o.k].toLowerCase()+' · Empates con igual puesto</small></div>'
+ if(o.k===1)html+=title('Peso en el artista')+item(library[0].get(o.key),pct(o.n/library[0].get(o.key).n),'Del total del artista')
+ if(o.k===2)html+=title('Peso en cada álbum')+rank(rs,1).map(a=>item(a.o,pct(a.n/a.o.n),fmt(a.n)+' de '+fmt(a.o.n)+' escuchas')).join('')
+ if(!o.k){
+ let [m]=peak24(rs,'m'),co=rows.filter(r=>r.m===m&&r[0]!==o)
+ html+='<details class="panel notes24 eras25"><summary>Your Musical Eras</summary><p>Etapas según tus escuchas anuales</p>'
+ let high=0,last=0
+ for(let y of years){
+ let n=o.years[y]||0;if(!n){last=0;continue}
+ const tag=!high?'Debut':!last?'Regreso':n>high?'Nuevo máximo':n>last?'En ascenso':n===last?'Estable':'Menor presencia'
+ html+='<div><b>'+y+' · '+tag+'</b><span>'+fmt(n)+' escuchas · #'+p[y]+'</span></div>'
+ high=Math.max(n,high);last=n
+ }
+ html+='<small>Los años incompletos pueden alterar la tendencia.</small></details>'
+ if(co.length)html+='<details class="panel notes24"><summary>También escuchabas…</summary><p>En tu mes récord · '+pretty24(m)+'</p>'+[0,2].map(k=>title(labels[k])+rank(co,k).slice(0,3).map(a=>item(a.o,fmt(a.n),a.o.artist)).join('')).join('')+'</details>'
+ }
+ return html
+}
+function frame25(o){
+ const saved=frames25[photoKey(o)]||[50,32,100]
+ popup('Encuadre de cabecera','<div class="frame25">'+art(o)+'</div>'+['Horizontal','Vertical','Zoom'].map((l,i)=>'<label class="slide">'+l+'<input type="range" min="'+(i===2?100:0)+'" max="'+(i===2?200:100)+'" id="fr'+i+'" value="'+saved[i]+'"></label>').join('')+'<p class="mut">El encuadre se guarda solo en este dispositivo. La foto original no cambia.</p>'+btn('Guardar encuadre',()=>{frames25[photoKey(o)]=values();keep25('frames',frames25);modal.close();applyFrame(main,values())},'primary'))
+ const values=()=>[0,1,2].map(i=>+$('fr'+i).value)
+ for(let i=0;i<3;i++)$('fr'+i).oninput=()=>applyFrame(modal,values())
+ applyFrame(modal,saved)
+}
+function applyFrame(target,[x,y,z]){
+ target.style.setProperty('--pos25',x+'% '+y+'%');target.style.setProperty('--zoom25',z/100)
+}
+function card25(o,pos){
+ const cv=document.createElement('canvas');cv.width=1080;cv.height=1350
+ const c=cv.getContext('2d'),g=c.createLinearGradient(0,0,1080,1350)
+ g.addColorStop(0,'#102b50');g.addColorStop(.7,'#49377e');g.addColorStop(1,'#136c78')
+ c.fillStyle=g;c.fillRect(0,0,1080,1350)
+ function text(t,y,n,color='#fff'){c.fillStyle=color;c.font='700 '+n+'px sans-serif';c.fillText(t,70,y,930)}
+ text('MUSIC STATS    /    ALL TIME',100,36,'#98f8e5')
+ let img=main.querySelector('.portrait .art img'),used=false
+ if(img?.complete&&img.naturalWidth)try{
+ let temp=document.createElement('canvas');temp.width=temp.height=520
+ let size=Math.min(img.naturalWidth,img.naturalHeight)
+ temp.getContext('2d').drawImage(img,(img.naturalWidth-size)/2,(img.naturalHeight-size)/2,size,size,0,0,520,520)
+ temp.toDataURL();c.drawImage(temp,70,165);used=true
+ }catch{}
+ if(!used)text('#'+fmt(pos),560,275,'#9befe5')
+ text(o.name,812,92);text(o.k?o.artist:'Artista',885,44,'#a8f3e5')
+ text(fmt(o.n)+' scrobbles',1050,76)
+ text('Ranking #'+fmt(pos)+'    /    Peak anual #'+Math.min(...Object.values(places(o))),1140,46)
+ text(es(o.start)+'   —   '+es(o.end),1260,36)
+ let url=cv.toDataURL('image/png')
+ popup('Compartir ficha','<img class="summaryPic" alt="Tarjeta musical" src="'+url+'"><a class="primary savePic" href="'+url+'" download="Music_Stats_ficha.png">Guardar PNG</a>'+(!used?'<p>Sin foto disponible para exportar. Puedes guardar la tarjeta con tus cifras.</p>':''))
+ cv.toBlob(blob=>{if(!blob||!modal.querySelector('.savePic'))return
+ let files=[new File([blob],'Music_Stats.png',{type:'image/png'})]
+ if(navigator.canShare?.({files})){let b=document.createElement('button');b.className='pill';b.textContent='Compartir imagen';b.onclick=()=>navigator.share({files}).catch(()=>{});modal.append(b)}
+ })
+}
+function tools25(o,pos){
+ const k=photoKey(o)
+ return '<div class="top25">'+btn('‹ Volver',back25,'pill back25')+'<b>'+esc(o.name)+'</b>'+btn(fav25.includes(k)?'★':'☆',()=>{fav25=fav25.includes(k)?fav25.filter(a=>a!==k):[k,...fav25];keep25('favorites',fav25);main.querySelector('.star25').textContent=fav25.includes(k)?'★':'☆'},'pill star25').replace('<button','<button aria-label="Favorito"')+btn('Compartir',()=>card25(o,pos))+'</div>'
+}
+function back25(){
+ let [previous,y,comp,m,l,x,expanded]=trail.pop()||[null,0,null,0,20]
+ focusItem=previous;other=comp;metric=m;limit=l;render()
+ ;[...main.querySelectorAll('details')].forEach((el,i)=>el.open=!!expanded?.[i])
+ restoreView(y,x);scroll25();enterPage(-22)
+}
+function scroll25(){
+ let bar=main.querySelector('.top25')
+ if(!bar)return
+ bar.classList.toggle('glass25',scrollY>155)
+ main.style.setProperty('--shift25',(motionOK()?Math.max(0,Math.min(scrollY,400))*.13:0)+'px')
+}
+window.addEventListener('scroll',()=>{if(focusItem&&!raf25)raf25=requestAnimationFrame(()=>{raf25=0;scroll25()})},{passive:true})
+let touch25
+main.addEventListener('touchstart',e=>{
+ let t=e.touches[0];touch25=focusItem&&e.touches.length===1&&t.clientX<95&&!e.target.closest('.scroll,.tabs,.shelf,.leaders,input,select,button,.chart,dialog')?[t.clientX,t.clientY,focusItem]:null
+},{passive:true})
+main.addEventListener('touchend',e=>{let t=e.changedTouches[0];if(touch25&&touch25[2]===focusItem&&t.clientX-touch25[0]>80&&Math.abs(t.clientY-touch25[1])<42)back25();touch25=null},{passive:true})
+document.addEventListener('click',e=>{
+ source25=null
+ let node=e.target.closest('button')?.querySelector('.art img')
+ if(node&&motionOK()&&node.complete)source25=[node.cloneNode(),node.getBoundingClientRect()]
+},{capture:true})
+function fly25(){
+ if(!source25||!motionOK()||!main.animate)return
+ let [pic,a]=source25;source25=null
+ const b=main.querySelector('.portrait .art')?.getBoundingClientRect()
+ if(!b||!a.width||!b.width)return
+ pic.style.cssText='position:fixed;pointer-events:none;z-index:20;object-fit:cover;left:'+b.left+'px;top:'+b.top+'px;width:'+b.width+'px;height:'+b.height+'px;transform-origin:top left'
+ document.body.append(pic)
+ pic.animate([{transform:'translate('+(a.left-b.left)+'px,'+(a.top-b.top)+'px) scale('+a.width/b.width+','+a.height/b.height+')',borderRadius:'18%'},{transform:'none',opacity:0}],{duration:380,easing:'cubic-bezier(.2,.8,.22,1)'}).finished.then(()=>pic.remove(),()=>pic.remove())
+}
+
 function recap(y,period=0,vs=undefined){
  let options=['Año completo',...months24,'T1 · ene–mar','T2 · abr–jun','T3 · jul–sep','T4 · oct–dic']
  let filter=r=>!period||(period<=12?+r.m.slice(5)===period:Math.ceil(+r.m.slice(5)/3)===period-12)
@@ -459,24 +625,20 @@ function feature(r){
 function home(){
  let n=rows.length,target=n<100000?100000:(Math.floor(n/25000)+1)*25000,r=rows.at(-1)
  function jump(s,id){go(s);document.getElementById(id)?.scrollIntoView()}
- let shortcuts=[['On Repeat',()=>jump('Anual','repeat')],['Breakthrough Artist',()=>jump('Anual','breakthrough')],['Evolución musical',()=>jump('All Time','evolution')],...['Mapa de calor','Artistas olvidados','Certificaciones','Hitos de reproducciones'].map((s,i)=>[s,()=>go('All Time',i+1)])]
+ let shortcuts=[['On Repeat',()=>jump('Anual','repeat')],['Récords y fidelidad',()=>go('All Time',6)],['Evolución musical',()=>jump('All Time','evolution')],...['Mapa de calor','Artistas olvidados','Certificaciones','Hitos de reproducciones'].map((s,i)=>[s,()=>go('All Time',i+1)])]
  return feature(r)+tiles(['Scrobbles',...labels],[n,library[0].size,library[1].size,titles(rows)])+
  btn('<span>✦ &nbsp; MUSIC WRAPPED</span><span>Mi '+years.at(-1)+' &nbsp; →</span>',()=>recap(years.at(-1)),'wrapBtn')+
- '<div class="entry24">'+btn('◷ Recuerdos',()=>go('All Time',5),'')+btn('✦ Music Awards',()=>go('All Time',6),'')+'</div>'+title('Tus números uno','<small>Todo el historial</small>')+leaders(rows)+
+ '<div class="entry24">'+btn('◷ Recuerdos',()=>go('All Time',5),'')+btn('✦ Music Awards',()=>go('Anual',1),'')+'</div>'+title('Tus números uno','<small>Todo el historial</small>')+leaders(rows)+
  '<div class="grid"><div>'+graph(rows)+title('Próximo hito')+'<div class="milestone"><b>'+fmt(target)+' scrobbles</b> · Faltan '+fmt(target-n)+'<div class="line"><i style="width:'+n/target*100+'%"></i></div></div></div><div>'+renderTop(rows,true)+'</div></div>'+
  title('Explorar')+'<div class="shortcuts">'+shortcuts.map(([s,f])=>btn(esc(s)+'<span>↗</span>',f,'quick')).join('')+'</div><div class="row wrap">'+btn(online?'Imágenes automáticas · Activas':'Activar imágenes automáticas',()=>settings(),'link')+btn('Mis fotos de artistas',()=>gallery(),'pill')+'</div>'
 }
 function lowest(){return years[0]}
 function showList(name,rs){popup(name,'<p class="mut">'+fmt(rs.length)+' escuchas</p>'+rank(rs,2).slice(0,15).map((a,i)=>item(a.o,fmt(a.n),'',i+1)).join(''))}
 function onRepeat(rs,k){let prev='',m,best=0,o,day;for(let r of rs){if(prev!==r.d){prev=r.d;m=new Map}let n=(m.get(r[k])||0)+1;m.set(r[k],n);if(n>best){best=n;o=r[k];day=r.t}}return item(o,fmt(best),(k?o.artist+' · ':'')+es(day))}
-function annual(){
- let rs=rows.filter(r=>r.y===year),artists=rank(rs,0),winner=artists.find(a=>byArtist.get(a.o).filter(r=>r.y<year).length<10)
- return title('YEARLY',select(years,years.indexOf(year),i=>{year=years[i];render()},'Año'))+kpis(rs,true)+btn('<span>✦ &nbsp; MUSIC WRAPPED</span><span>'+year+' &nbsp; →</span>',()=>recap(year),'wrapBtn')+leaders(rs)+'<div class="grid"><div>'+graph(rs,true)+'<div id="repeat"></div>'+title('On Repeat')+'<small>Máximo de escuchas en un día</small>'+labels.map((_,k)=>onRepeat(rs,k)).join('')+'<div id="breakthrough"></div>'+title('Breakthrough Artist')+'<small>'+artists.filter(a=>first.get(a.o)===year).length+' artistas nuevos · Menos de 10 escuchas previas para optar al título</small>'+(winner?item(winner.o,fmt(winner.n),pct(winner.n/rs.length)+' del año'):'<p>Sin candidatos</p>')+'</div><div>'+renderTop(rs)+'</div></div>'
-}
 function collection(){
- let out=title('ALL TIME',select(['Ranking','Mapa de calor','Olvidados','Certificaciones','Hitos','Recuerdos','Music Awards'],view,i=>{view=i;render()},'Sección'))
+ let out=title('ALL TIME',select(['Ranking','Mapa de calor','Olvidados','Certificaciones','Hitos','Recuerdos','Récords y fidelidad'],view,i=>{view=i;render()},'Sección'))
  if(view===5)return out+memories24()
- if(view===6)return out+awards24()
+ if(view===6)return out+history25()
  if(view===0){
  let rs=rows.filter(r=>r.y>=low&&r.y<=high)
  return out+'<div class="pair"><label>Desde'+select(years,years.indexOf(low),i=>{low=years[i];high=Math.max(high,low);render()},'Desde')+'</label><label>Hasta'+select(years,years.indexOf(high),i=>{high=years[i];low=Math.min(low,high);render()},'Hasta')+'</label></div>'+kpis(rs,false)+btn('✦  Wrapped de todo el historial  →',()=>recap(0),'wrapBtn')+leaders(rs)+'<div class="grid"><div id="evolution">'+graph(rs)+'</div><div>'+renderTop(rs)+'</div></div>'
@@ -533,7 +695,7 @@ function restoreView(y,x){
  window.scrollTo(0,y)
 }
 let trail=[]
-function openItem(o){trail.push([focusItem,window.scrollY,other,metric,limit,offsets(),!!main.querySelector("details[open]")]);modal.close();other=null;focusItem=o;metric=0;limit=20;render();scrollTo(0,0);enterPage(28)}
+function openItem(o){seen25(o);trail.push([focusItem,window.scrollY,other,metric,limit,offsets(),[...main.querySelectorAll("details")].map(e=>e.open)]);modal.close();other=null;focusItem=o;metric=0;limit=20;render();scrollTo(0,0);scroll25();fly25();enterPage(28)}
 let other=null
 function chooseArtist(o){
  const pool=[...library[0].values()].filter(a=>a!==o).sort((a,b)=>b.n-a.n)
@@ -564,9 +726,9 @@ function compare(o){
 }
 function detail(o){
  let rs=byArtist.get(library[0].get(o.key)).filter(r=>r[o.k]===o),pos=1+[...library[o.k].values()].filter(v=>v.n>o.n).length
- let s=btn('← Volver',()=>{let [previous,y,comp,m,l,x,expanded]=trail.pop()||[null,0,null,0,20];focusItem=previous;other=comp;metric=m;limit=l;render();if(expanded&&main.querySelector("details"))main.querySelector("details").open=true;restoreView(y,x);enterPage(-22)})+'<section class="profile">'+portrait(o)+'<div class="details">'+title(labels[o.k]+' · #'+fmt(pos),'<span class="badge">'+levels[tier(o.k,o.n)]+'</span>')+'<h1>'+esc(o.name)+'</h1>'+(o.k?btn(esc(o.artist),()=>openItem(library[0].get(o.key)),'link'):'')+'<div class="big">'+fmt(o.n)+'</div><small>Scrobbles · '+pct(o.n/rows.length)+' del historial</small><p class="mut">'+es(o.start)+' — '+es(o.end)+'</p></div></section><div class="panel controls">'+title('Escuchas por año')+chart(rs)+'</div>'
- if(!o.k){s=s.replace('class="profile">','class="profile artist22">'+btn('Foto',()=>document.querySelector('.artist22').classList.toggle('editing'),'pill edit22')).replace('</section>',other?'</section>'+compare(o):compare(o)+'</section>');let yearsList=years.filter(y=>o.years[y]);s+=title('Posición anual')+'<div class="scroll"><table><tr>'+yearsList.map(y=>'<th>'+y+'</th>').join('')+'</tr><tr>'+yearsList.map(y=>'<td>#'+(1+[...library[0].values()].filter(a=>a.years[y]>o.years[y]).length)+'</td>').join('')+'</tr></table></div>'}
- s=s.replace('<div class="panel controls">',jumps24(o)+'<div class="panel controls">');s+=deep24(o,rs)
+ let s=tools25(o,pos)+'<section class="profile">'+portrait(o)+'<div class="details">'+title(labels[o.k]+' · #'+fmt(pos),'<span class="badge">'+levels[tier(o.k,o.n)]+'</span>')+'<h1>'+esc(o.name)+'</h1>'+(o.k?btn(esc(o.artist),()=>openItem(library[0].get(o.key)),'link'):'')+'<div class="big">'+fmt(o.n)+'</div><small>Scrobbles · '+pct(o.n/rows.length)+' del historial</small><p class="mut">'+es(o.start)+' — '+es(o.end)+'</p></div></section><div class="panel controls">'+title('Escuchas por año')+chart(rs)+'</div>'
+ if(!o.k){s=s.replace('class="profile">','class="profile artist22">'+btn('Foto',()=>document.querySelector('.artist22').classList.toggle('editing'),'pill edit22')).replace('</section>',other?'</section>'+compare(o):compare(o)+'</section>');}
+ s=s.replace('<div class="panel controls">',jumps24(o)+'<div class="panel controls">');s+=career25(o,rs)+deep24(o,rs)
  if(o.k===1)return s
  if(o.k===2)return s+title('Últimas escuchas')+rs.slice(-20).reverse().map(r=>'<div class="item"><span class="info">'+es(r.t)+'</span>'+clock(r.t)+'</div>').join('')
  if(!o.k)return s+libraryShelf(rs)
@@ -574,16 +736,18 @@ function detail(o){
 }
 function results(){
  let q=fold(query.trim()),a=[...all.values()].filter(o=>(screen==='Buscar'||o.k===0)&&fold(o.name+' '+o.artist).includes(q)).sort((a,b)=>b.n-a.n)
- $('results').innerHTML=(a.length?a.slice(0,limit).map(o=>item(o,fmt(o.n),(o.k===0?'Artista':(o.k===1?'Álbum':'Canción')+' · '+o.artist))).join(''):'<p class="mut">No hay coincidencias.</p>')+(a.length>limit?btn('Mostrar más',()=>{limit+=30;results()},'primary'):'')
+ $('results').innerHTML=(!q&&screen==='Buscar'?saved25():'')+(a.length?a.slice(0,limit).map(o=>item(o,fmt(o.n),(o.k===0?'Artista':(o.k===1?'Álbum':'Canción')+' · '+o.artist))).join(''):'<p class="mut">No hay coincidencias.</p>')+(a.length>limit?btn('Mostrar más',()=>{limit+=30;results()},'primary'):'')
 }
 function go(s,v=0){const seq=['Inicio','Anual','All Time','Artistas','Buscar'],dir=Math.sign(seq.indexOf(s)-seq.indexOf(screen));trail=[];other=null;screen=s;view=v;mode=kind=metric=0;focusItem=null;limit=20;query='';render();scrollTo(0,0);enterPage(dir*16)}
 function render(){
+ document.body.style.removeProperty('--mood25')
+ if(focusItem)applyFrame(main,frames25[photoKey(focusItem)]||[50,32,100])
  actions=[]
  $('actions').innerHTML=['Datos'].map(k=>'<button class="ico" aria-label="'+k+'" '+act(()=>k==='Buscar'?go(k):settings())+'>'+icon(k)+'</button>').join('')
- const prevTab=nav.querySelector('.active')?.offsetLeft;nav.innerHTML=['Inicio','Anual','All Time','Artistas','Buscar'].map(k=>btn(icon(k)+({Inicio:'Inicio',Anual:'Anual','All Time':'All Time',Artistas:'Artistas',Buscar:'Buscar'})[k],()=>go(k),screen===k?'active':'')).join('')
+ const prevTab=nav.querySelector('.active')?.offsetLeft;nav.innerHTML=['Inicio','Anual','All Time','Artistas','Buscar'].map(k=>btn(icon(k)+({Inicio:'Inicio',Anual:'Anual','All Time':'All Time',Artistas:'Artistas',Buscar:'Buscar'})[k],()=>{if(k===screen&&!focusItem)window.scrollTo({top:0,behavior:motionOK()?'smooth':'instant'});else go(k)},screen===k?'active':'')).join('')
  tabMove(prevTab);if(!focusItem&&['Artistas','Buscar'].includes(screen)){
  main.innerHTML='<h1>'+(screen==='Artistas'?'Artistas':screen)+'</h1><input type="search" aria-label="Buscar" placeholder="'+(screen==='Buscar'?'Canción, álbum o artista':'Nombre del artista')+'…" id="search"><div id="results" class="controls"></div>'
- let field=$('search');field.value=query;field.oninput=()=>{query=field.value;limit=20;results()};results();if(screen==='Buscar'&&!query)field.focus({preventScroll:true})
+ let field=$('search');field.value=query;field.oninput=()=>{query=field.value;limit=20;results()};results();if(screen==='Buscar'&&!query&&!recent25.length)field.focus({preventScroll:true})
  }else main.innerHTML=(focusItem?detail(focusItem):screen==='Inicio'?home():screen==='Anual'?annual():collection())+'<div class="mut foot">Historial hasta el '+es(rows.at(-1).t)+'</div>'
 }
 document.addEventListener('change',e=>{if(e.target.id==='memDay'&&e.target.value){memDate=e.target.value;render()}})
@@ -596,7 +760,7 @@ function libraryShelf(rs){
  return title('Discografía','<small>'+discs.length+' álbumes</small>')+'<div class="shelf" tabindex="0">'+discs.map(({o,n})=>btn(art(o)+'<b>'+esc(o.name)+'</b><small>'+fmt(n)+' escuchas</small>',()=>openItem(o),'disc22')).join('')+'</div>'+title('Canciones más escuchadas')+rank(rs,2).slice(0,20).map((a,i)=>item(a.o,fmt(a.n),'',i+1)).join('')
 }
 function info22(){
- return '<div class="version22"><b>Music Stats · v2.4.1</b><p>Última escucha · '+es(rows.at(-1).t)+' · '+clock(rows.at(-1).t)+'</p><p id="count22">Contando fotos…</p>'+btn('Buscar actualizaciones',check22,'pill')+'<div role="status" id="check22"></div></div>'
+ return '<div class="version22"><b>Music Stats · v2.5</b><p>Última escucha · '+es(rows.at(-1).t)+' · '+clock(rows.at(-1).t)+'</p><p id="count22">Contando fotos…</p>'+btn('Buscar actualizaciones',check22,'pill')+'<div role="status" id="check22"></div></div>'
 }
 async function check22(){
  const target=$('check22')
@@ -609,7 +773,7 @@ async function check22(){
  if(!res.ok)throw Error()
  const text=await res.text(),m=text.match(/<small>v([0-9]+(?:[.][0-9]+)+)<\/small>/)
  if(!m||!text.includes('MUSIC STATS'))throw Error()
- const v=m[1].split('.').map(Number),delta=v.map((n,i)=>n-([2,4,1][i]||0)).find(Boolean)||0
+ const v=m[1].split('.').map(Number),delta=v.map((n,i)=>n-([2,5][i]||0)).find(Boolean)||0
  if(delta<=0){target.textContent=delta?'GitHub todavía muestra una versión anterior.':'Tienes la última versión publicada.';return}
  target.textContent='Disponible · v'+m[1]+' '
  const b=document.createElement('button');b.className='pill';b.textContent='Actualizar ahora'
@@ -998,7 +1162,7 @@ function portrait(o){
  let b=$('resetPic')
  if(b&&o===focusItem)b.hidden=!x
  }).catch(()=>{})
- return '<div class="portrait">'+art(o)+'<div><small role="status"></small>'+btn(online?'Reintentar búsqueda':'Activar búsqueda',()=>retryPic(o),'pill retry')+btn('Elegir imagen',()=>choosePhoto(o),'primary')+'<button id="resetPic" class="link" hidden '+act(async()=>{if(!confirm('¿Quitar tu imagen de esta ficha? Se volverá a usar la imagen disponible.'))return;try{await photos(key,null);render()}catch{alert('No se pudo borrar la imagen.')}})+'>Quitar imagen propia</button><a hidden target="_blank" rel="noopener noreferrer" class="link">Fuente y créditos ↗</a></div></div>'
+ return '<div class="portrait">'+art(o)+'<div><small role="status"></small>'+btn(online?'Reintentar búsqueda':'Activar búsqueda',()=>retryPic(o),'pill retry')+btn('Elegir imagen',()=>choosePhoto(o),'primary')+btn('Encuadre',()=>frame25(o),'pill')+'<button id="resetPic" class="link" hidden '+act(async()=>{if(!confirm('¿Quitar tu imagen de esta ficha? Se volverá a usar la imagen disponible.'))return;try{await photos(key,null);render()}catch{alert('No se pudo borrar la imagen.')}})+'>Quitar imagen propia</button><a hidden target="_blank" rel="noopener noreferrer" class="link">Fuente y créditos ↗</a></div></div>'
 }
 function choosePhoto(o){
  if(o.k!==0)return
